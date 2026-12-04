@@ -1,0 +1,9 @@
+{
+  "_comment": "Plug-in entry scripts, loaded in order when the first interactive figure nears the viewport. Missing files are skipped. Each module calls RSEmu.register(name, factory).",
+  "scripts": [
+    "assets/vendor/d3/d3.min.js",
+    "assets/js/charts/index.js",
+    "assets/js/arch/index.js",
+    "assets/js/playground/index.js"
+  ]
+}

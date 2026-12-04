@@ -1,0 +1,6 @@
+[
+  {"label": "Identical repeat pairs", "value": "{{AbsRepeatPairs}}", "unit": "/ {{AbsRepeatPairs}}", "sub": "{{AbsConfigs}} configurations · {{ProseFamilies}} workload families · Jazzy & Humble · {{ProseRmws}} middleware", "href": "#repeat"},
+  {"label": "Reported failures reached", "value": "{{ProseIssues}}", "unit": "issues", "sub": "one changed input each · median search under {{AbsSearchSeconds}} s · one never seen in {{ProseIssueRealRuns}} real runs", "href": "#interventions"},
+  {"label": "Executor conclusions agree", "value": "{{AbsExecAgree}}", "unit": "/ {{AbsExecAgree}}", "sub": "{{ProseExecStudies}} published studies reconstructed on {{ProseMachines}} machines", "href": "#fidelity"},
+  {"label": "Concurrent runs = reference", "value": "{{ConcKMax}}", "unit": "runs", "sub": "on one machine, each matching its single-run record · up to {{GalleryHosts}} emulated hosts", "href": "#scale"}
+]

@@ -1,0 +1,13 @@
+### Under the hood
+
+<div class="grid-3">
+<div class="card reveal"><h3>A token per emulated host</h3><p>Each emulated host has one token, a permission to run native code that one thread holds at a time. The thread runs from one intercepted call to the next; blocking operations release the token. Several modeled processors serve eligible work concurrently.</p></div>
+<div class="card reveal"><h3>Unmodified software</h3><p>A preloaded library overrides about {{ProsePosixCalls}} POSIX library functions on x86-64 Linux. Each call returns a modeled result, a documented error, or a rejection of the run with its reason. An optional seccomp filter traps system calls that bypass the library.</p></div>
+<div class="card reveal"><h3>Deterministic event order</h3><p>Simultaneous events resolve by virtual time, a fixed priority per event type, emulated-host identity, and a host-local sequence number. Each model draws from its own seeded stream, so development-machine timing enters no decision.</p></div>
+<div class="card reveal"><h3>Processor service</h3><p>Work of CPU cost <em>c</em> that starts at <em>t</em> completes at <em>t + c</em>, extended by waiting and preemption. Processor count, priorities, affinity, and policies such as arrival order, time sharing, fixed priority, or earliest deadline decide who is served.</p></div>
+<div class="card reveal"><h3>Links, receive resources, Wi-Fi</h3><p>Links apply queue capacity, bandwidth, delay, loss, and scheduled changes. Fragment reassembly, socket buffers, and middleware reception consume memory and processor service. ns-3 channel models supply Wi-Fi deliveries on the same timeline.</p></div>
+<div class="card reveal"><h3>CPU cost profiles</h3><p>An uninstrumented real run on the target machine supplies each thread's total CPU time; a separate run measures the cost of each intercepted operation by payload size. The profile is an input of the run configuration.</p></div>
+<div class="card reveal"><h3>Plant coupling</h3><p>A physics step completes only when no pending software or delivery event can still change its command. Gazebo threads run under the token; MuJoCo advances through a plugin that steps only when RS-Emu permits.</p></div>
+<div class="card reveal"><h3>Parallel emulated hosts</h3><p>Each host can advance on its own core up to the earliest time another host could affect it, bounded by the minimum link delay (lookahead). Parallel execution produces the serial event order.</p></div>
+<div class="card reveal"><h3>First divergence</h3><p>Comparing the event traces of two runs locates the earliest event at which they differ. The events after it show how a changed delivery or computation reaches reception, controller reads, and commands.</p></div>
+</div>

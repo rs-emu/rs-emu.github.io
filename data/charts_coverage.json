@@ -1,0 +1,171 @@
+{
+  "rows": [
+    {
+      "group": "Layer",
+      "layer": "Distribution",
+      "label": "Jazzy · Humble",
+      "evidence": "47 Jazzy entry points; 40/40 Humble entry points repeat their event traces.",
+      "provenance": [
+        {
+          "value": "47",
+          "macro": "DemoTotal",
+          "product": "47 entry points × 3 middleware implementations × 2 runs"
+        },
+        {
+          "value": "40/40",
+          "macro": "DemoHumbleTotal",
+          "product": "40 entry points × 3 middleware implementations × 2 runs"
+        }
+      ]
+    },
+    {
+      "group": "Layer",
+      "layer": "Middleware",
+      "label": "Fast DDS · Cyclone DDS · Zenoh",
+      "evidence": "",
+      "provenance": []
+    },
+    {
+      "group": "Layer",
+      "layer": "Transport",
+      "label": "UDP · TCP · Shared memory",
+      "evidence": "",
+      "provenance": []
+    },
+    {
+      "group": "Layer",
+      "layer": "Framework",
+      "label": "Nav2 · MoveIt · ros2_control · PX4",
+      "evidence": "",
+      "provenance": []
+    },
+    {
+      "group": "Layer",
+      "layer": "Physics",
+      "label": "Gazebo · MuJoCo",
+      "evidence": "",
+      "provenance": []
+    },
+    {
+      "group": "Layer",
+      "layer": "Link",
+      "label": "In-host · Wired · ns-3 Wi-Fi",
+      "evidence": "",
+      "provenance": []
+    },
+    {
+      "group": "Layer",
+      "layer": "Hosts",
+      "label": "1 to 64 emulated hosts",
+      "evidence": "",
+      "provenance": [
+        {
+          "value": "64",
+          "macro": "GalleryHosts",
+          "product": "32 talker/listener pairs × 2 hosts"
+        }
+      ]
+    },
+    {
+      "group": "Workload",
+      "layer": "ROS 2 demos",
+      "label": "All official demos, three middleware, Jazzy and Humble",
+      "evidence": "47 Jazzy entry points; 40/40 Humble entry points repeat their event traces.",
+      "provenance": [
+        {
+          "value": "47",
+          "macro": "DemoTotal",
+          "product": "47 entry points × 3 middleware implementations × 2 runs"
+        },
+        {
+          "value": "40/40",
+          "macro": "DemoHumbleTotal",
+          "product": "40 entry points × 3 middleware implementations × 2 runs"
+        }
+      ]
+    },
+    {
+      "group": "Workload",
+      "layer": "Controllers",
+      "label": "ros2_control demos in Gazebo",
+      "evidence": "96/96 real and 768/768 emulated controller activations.",
+      "provenance": [
+        {
+          "value": "96/96",
+          "macro": "IdentControllerActivationNative",
+          "product": "48 configurations × 2 real runs"
+        },
+        {
+          "value": "768/768",
+          "macro": "IdentControllerActivationEmu",
+          "product": "48 configurations × 8 seeds × 2 runs"
+        }
+      ]
+    },
+    {
+      "group": "Workload",
+      "layer": "Navigation",
+      "label": "Nav2 with TurtleBot3 in Gazebo",
+      "evidence": "",
+      "provenance": []
+    },
+    {
+      "group": "Workload",
+      "layer": "Manipulation",
+      "label": "MoveIt with OpenMANIPULATOR-X in MuJoCo",
+      "evidence": "",
+      "provenance": []
+    },
+    {
+      "group": "Workload",
+      "layer": "Aerial swarm",
+      "label": "10 PX4 vehicles in one Gazebo world",
+      "evidence": "10/10 vehicles complete the mission in each of 2 runs.",
+      "provenance": [
+        {
+          "value": "10/10",
+          "macro": "SwarmEmu",
+          "product": "10 vehicles × 2 runs"
+        },
+        {
+          "value": "2",
+          "macro": "SwarmRuns",
+          "product": "10 vehicles × 2 runs"
+        }
+      ]
+    },
+    {
+      "group": "Workload",
+      "layer": "Executors",
+      "label": "Three published executor studies",
+      "evidence": "All 360 conclusions agree with real execution.",
+      "provenance": [
+        {
+          "value": "360",
+          "macro": "AbsExecAgree",
+          "product": "4 device profiles × 90 executor comparisons"
+        }
+      ]
+    },
+    {
+      "group": "Workload",
+      "layer": "Research code",
+      "label": "Code of four published papers",
+      "evidence": "9/17 screened repositories run in real execution.",
+      "provenance": [
+        {
+          "value": "9",
+          "macro": "ZooNative",
+          "product": "17 research repositories × 1 real-execution screening"
+        },
+        {
+          "value": "17",
+          "macro": "ZooTotal",
+          "product": "17 research repositories × 1 real-execution screening"
+        }
+      ]
+    }
+  ],
+  "schema": "rs-emu-charts-v1",
+  "chart": "coverage"
+}

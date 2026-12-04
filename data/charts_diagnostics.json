@@ -1,0 +1,226 @@
+{
+  "boundaries": [
+    {
+      "label": "Nav2 shutdown hang",
+      "group": "Boundaries",
+      "native": {
+        "value": "15/200",
+        "macro": "TtrNavHits",
+        "product": "200 real runs per issue"
+      },
+      "endpoints": [
+        {
+          "value": "22.188150",
+          "macro": "NavEngTwoFail",
+          "product": "8 seeds × 2 runs per boundary input"
+        },
+        {
+          "value": "22.188151",
+          "macro": "NavEngTwoPass",
+          "product": "8 seeds × 2 runs per boundary input"
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "16/16",
+          "macro": "NavEngTwoFailSymptom",
+          "product": "8 seeds × 2 runs per boundary input"
+        },
+        {
+          "value": "10/16",
+          "macro": "NavEngTwoPassSymptom",
+          "product": "8 seeds × 2 runs per boundary input"
+        }
+      ],
+      "unit": "ms",
+      "note": "Boundary found at one run seed. The pass side still hangs for some other seeds."
+    },
+    {
+      "label": "ros2_control configure",
+      "group": "Boundaries",
+      "native": {
+        "value": "0/200",
+        "macro": "TtrControlHits",
+        "product": "200 real runs per issue"
+      },
+      "endpoints": [
+        {
+          "value": "89.93892",
+          "macro": "DutyPass",
+          "product": "8 seeds × 2 runs per boundary input"
+        },
+        {
+          "value": "89.93893",
+          "macro": "DutyFail",
+          "product": "8 seeds × 2 runs per boundary input"
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "0/16",
+          "macro": "DutyPassSymptom",
+          "product": "8 seeds × 2 runs per boundary input"
+        },
+        {
+          "value": "16/16",
+          "macro": "DutyFailSymptom",
+          "product": "8 seeds × 2 runs per boundary input"
+        }
+      ],
+      "unit": "% duty",
+      "note": "Adjacent contention inputs. The upstream-fixed controller activates at the failing input."
+    },
+    {
+      "label": "Fast DDS lost response",
+      "group": "Boundaries",
+      "native": {
+        "value": "2/200",
+        "macro": "TtrDiscHits",
+        "product": "200 real runs per issue"
+      },
+      "endpoints": [
+        {
+          "value": "0.013408637",
+          "macro": "LossEngTwoPass",
+          "product": "8 seeds × 2 runs per boundary input"
+        },
+        {
+          "value": "0.0134086376",
+          "macro": "LossEngTwoFail",
+          "product": "8 seeds × 2 runs per boundary input"
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "0/16",
+          "macro": "LossEngTwoPassSymptom",
+          "product": "8 seeds × 2 runs per boundary input"
+        },
+        {
+          "value": "16/16",
+          "macro": "LossEngTwoFailSymptom",
+          "product": "8 seeds × 2 runs per boundary input"
+        }
+      ],
+      "unit": "loss probability",
+      "note": "A discovery acknowledgement is delivered at one endpoint and dropped at the other."
+    }
+  ],
+  "cancellation": [
+    {
+      "label": "Python cancellation: native failures",
+      "value": "200/200",
+      "macro": "PythonNative",
+      "product": "200 real runs per issue",
+      "note": ""
+    },
+    {
+      "label": "C++ cancellation: native failures",
+      "value": "200/200",
+      "macro": "CppNative",
+      "product": "200 real runs per issue",
+      "note": ""
+    },
+    {
+      "label": "One-nanosecond variant: flipping configurations",
+      "value": "9/9",
+      "macro": "CxxCancelOneNsFlip",
+      "product": "9 configurations × 8 seeds × 2 runs",
+      "note": ""
+    },
+    {
+      "label": "Native variant: exits before interrupt",
+      "value": "16/16",
+      "macro": "CxxCancelOneNsNativeExit",
+      "product": "16 real runs",
+      "note": ""
+    },
+    {
+      "label": "Emulated variant: exits before interrupt",
+      "value": "144/144",
+      "macro": "CxxCancelOneNsExit",
+      "product": "9 configurations × 8 seeds × 2 runs",
+      "note": ""
+    },
+    {
+      "label": "Zero-delay variant: waits for interrupt",
+      "value": "144/144",
+      "macro": "CxxCancelZeroNsHang",
+      "product": "9 configurations × 8 seeds × 2 runs",
+      "note": ""
+    },
+    {
+      "label": "Cancellation repeat pairs",
+      "value": "304/304",
+      "macro": "QEightCancelEqualPairs",
+      "product": "38 configurations × 8 seeds × 2 runs",
+      "note": ""
+    }
+  ],
+  "effects": [
+    {
+      "label": "Executor starvation",
+      "native": "An exclusive group starves one callback; reentrant or single-threaded execution recovers.",
+      "emu": [
+        {
+          "label": "Exclusive: starvation runs",
+          "value": "32/32",
+          "macro": "StarveEmuStop",
+          "product": "2 configurations × 8 seeds × 2 runs",
+          "note": ""
+        },
+        {
+          "label": "Recovery runs",
+          "value": "64/64",
+          "macro": "StarveEmuRecover",
+          "product": "4 configurations × 8 seeds × 2 runs",
+          "note": ""
+        }
+      ],
+      "native_product": {
+        "value": "8",
+        "macro": "StarveRuns",
+        "product": "6 configurations × 8 real runs"
+      },
+      "note": "Diagnostic: compares whether a callback starves. Its identity differs in Jazzy; starvation size is not compared."
+    },
+    {
+      "label": "Callback-group blocking",
+      "native": "Shared group: no calls complete before timeout. Separate groups: calls complete.",
+      "emu": [
+        {
+          "label": "Separate-group completed calls",
+          "value": "11",
+          "macro": "CbgCalls",
+          "product": "2 configurations × 8 seeds × 2 runs",
+          "note": ""
+        },
+        {
+          "label": "Emulated runs per condition",
+          "value": "16",
+          "macro": "CbgEmuRuns",
+          "product": "2 configurations × 8 seeds × 2 runs",
+          "note": ""
+        }
+      ],
+      "native_product": {
+        "value": "8",
+        "macro": "CbgNativeRuns",
+        "product": "2 configurations × 8 real runs"
+      },
+      "note": "Real and emulated executions block in the shared group and complete the same number of calls with separate groups."
+    }
+  ],
+  "fixed_control": {
+    "value": "16/16",
+    "macro": "DutyFixedPass",
+    "product": "8 seeds × 2 runs per boundary input"
+  },
+  "nav_note": {
+    "value": "at run seed 42; at the pass side 5/8 seeds still hang",
+    "macro": "NavEngTwoNote",
+    "product": "8 seeds × 2 runs per boundary input"
+  },
+  "schema": "rs-emu-charts-v1",
+  "chart": "diagnostics"
+}

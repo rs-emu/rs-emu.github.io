@@ -1,0 +1,136 @@
+{
+ "layers": {
+  "title": "The execution gap",
+  "kind": "illustrative",
+  "caption": "Two hosts run nodes, executors, middleware, and kernel over their processors, joined by a link and closed through the robot body. Timing decisions occur at every layer.",
+  "fallback": "assets/figs/fig_layers.svg",
+  "fallback_alt": "Layers of a distributed robot software system"
+ },
+ "arch": {
+  "title": "Controlled publication through RS-Emu",
+  "kind": "illustrative",
+  "caption": "Processes and threads above intercepted C-library calls feed an event queue and a token per emulated host. Modeled processors, link delivery, and the physics bound decide progress; inputs and event-trace outputs appear at right.",
+  "fallback": "assets/figs/fig_framework.svg",
+  "fallback_alt": "RS-Emu framework"
+ },
+ "principle": {
+  "title": "A laser scan over a declared Wi-Fi link",
+  "kind": "illustrative",
+  "caption": "Native threads decide what is computed and sent; declared service and link models decide when each held call and delivery takes effect. A 3 ms delay makes the 10 ms control callback read the old sample, a 1 ms delay the new one. Times and run outcomes are illustrative.",
+  "fallback": "assets/figs/fig_principle.svg",
+  "fallback_alt": "Principle example"
+ },
+ "mosaic": {
+  "title": "Real runs under RS-Emu",
+  "kind": "measured",
+  "caption": "Each tile is a recording of one emulated run. Workload, distribution, hosts, seed, and repeat of every clip are listed in media/manifest.json.",
+  "source": [
+   "media/manifest.json"
+  ]
+ },
+ "coverage": {
+  "title": "Unmodified software whose event traces repeat",
+  "kind": "measured",
+  "caption": "Covered layers and workloads.",
+  "runs": "Demos: {{DemoTotal.product}}{{#if ZooWorkloadRuns}} · Research code: {{ZooWorkloadRuns.product}}{{/if}}"
+ },
+ "studio-tb3": {
+  "title": "TurtleBot3 Nav2 fleet",
+  "kind": "measured",
+  "caption": "Studio replay of a TurtleBot3 Nav2 fleet: deployment, network activity, and processor schedule at one instant of virtual time.",
+  "fallback": "assets/figs/fig_studio_tb3.jpg",
+  "fallback_alt": "Studio replay of a TurtleBot3 Nav2 fleet"
+ },
+ "studio-swarm": {
+  "title": "Ten-vehicle PX4 swarm on {{SwarmHosts}} hosts",
+  "kind": "measured",
+  "caption": "Studio replay of the PX4 swarm: host graph, link gauges, and a two-core scheduling timeline.",
+  "fallback": "assets/figs/fig_studio_hosts.jpg",
+  "fallback_alt": "Studio replay of a ten-vehicle PX4 swarm"
+ },
+ "studio-hosts": {
+  "title": "Host timelines",
+  "kind": "measured",
+  "caption": "Select a host to see its execution timeline."
+ },
+ "env": {
+  "title": "Identical repeats under execution and environment changes",
+  "kind": "measured",
+  "caption": "One reference run per configuration.",
+  "runs": "{{ConcRunsTotal.product}} · Links: {{LinkConditionsAll.product}}"
+ },
+ "repeatmap": {
+  "title": "Repeat matrix",
+  "kind": "measured",
+  "caption": "Workload families × variants × distributions × middleware. Every cell repeats its event trace and decision hash at every seed.",
+  "runs": "{{AbsRepeatPairs.product}}"
+ },
+ "identity": {
+  "title": "Real-execution outcomes of the same configurations",
+  "kind": "measured",
+  "caption": "Each configuration also runs twice in real execution.",
+  "runs": "{{IdentParityConfigs.product}}"
+ },
+ "failures": {
+  "title": "Reported upstream failures",
+  "kind": "measured",
+  "caption": "First is the active time from the start of real execution to its first failure. Found is the median active time of five seed searches to the first reproduction, one seed at a time or with K = 8 concurrent runs, including startup and teardown.",
+  "runs": "{{TtrAttempts}} real runs per issue · search times are medians over {{ProseBlocks}} blocks"
+ },
+ "ttr": {
+  "title": "Time to reproduce",
+  "kind": "measured",
+  "caption": "Search time to the first reproduction, by issue and mode."
+ },
+ "repro": {
+  "title": "Executor studies on stock code: real execution against RS-Emu",
+  "kind": "measured",
+  "caption": "(a) Sink median at queue depth two. (b) Chain mean by policy. (c) Missed releases by utilization. Each machine uses its own CPU cost profile. Points on the solid line agree exactly, dotted lines mark ±10 %, bars span the real runs.",
+  "runs": "{{ReproThreeRuns.product}} · {{AbsExecAgree}} comparisons on {{ProseMachines}} machines",
+  "source": [
+   "data/csv/executor_studies.csv"
+  ],
+  "fallback": "assets/figs/fig_repro_scatter.svg",
+  "fallback_alt": "Executor-study scatter plots"
+ },
+ "cpuoff": {
+  "title": "The processor model carries the conclusions",
+  "kind": "measured",
+  "caption": "Executor comparisons with and without CPU costs.",
+  "runs": "{{StatusACpuOffTotal}} comparisons on two machines"
+ },
+ "wifi": {
+  "title": "Wireless contention on a declared channel",
+  "kind": "measured",
+  "caption": "Round trips to a GPU service as channel utilization rises.",
+  "runs": "{{QEightWifiPlanned.product}} · identical pairs {{QEightWifiEqualPairs}}"
+ },
+ "fidelity-grid": {
+  "title": "Agreement with real execution, by resource condition",
+  "kind": "measured",
+  "caption": "Communication and computation conditions compared with real execution: regime, numeric, direction, and ordering agreement."
+ },
+ "timing": {
+  "title": "Millisecond timing, real execution against RS-Emu",
+  "kind": "measured",
+  "caption": "Upper rows agree within the stated error at p50 and p90, comparing the pooled emulated quantile with the mean of the per-run real quantiles; the behavior planner keeps its period in all six Autoware configurations. Lower rows depart at the median: their departures follow where startup work is placed between blocking waits, or the assignment of work to executor workers.",
+  "runs": "Per configuration: {{AWStTwoEmuPair.product}} emulated runs; {{ExecutorNativeRuns}} real runs"
+ },
+ "quota": {
+  "title": "Processor quota against the device",
+  "kind": "measured",
+  "caption": "Nav2 goal success under a cgroup quota and on the Orin. Device timestamps come from passive packet capture on the simulator host.",
+  "runs": "{{NavDevRuns.product}}"
+ },
+ "costscale": {
+  "title": "Cost and scale",
+  "kind": "measured",
+  "caption": "(a) Virtual time per wall second by workload. (b) Token handoff and system-call filter overhead. (c) Completed runs per hour against concurrent runs K. (d) Wall per virtual second against emulated hosts.",
+  "runs": "Hosts: {{ScaleSlowMax.product}} · Concurrency: {{ConcRunsTotal.product}}",
+  "source": [
+   "data/csv/cost_virtual_per_wall.csv"
+  ],
+  "fallback": "assets/figs/fig_costscale.svg",
+  "fallback_alt": "Cost and scale panels"
+ }
+}

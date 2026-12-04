@@ -1,0 +1,10 @@
+---
+eyebrow: How RS-Emu works
+title: Native computation decides what. Declared models decide when.
+lede: RS-Emu separates what the software computes from when its work completes, and places computation and communication on one virtual timeline.
+---
+<div class="grid-3">
+<div class="card reveal"><div class="icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4h12v12H4z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4v12M4 10h4" stroke="currentColor" stroke-width="1.6"/></svg></div><h3>Separate work from completion time</h3><p>A runtime library loaded into every process intercepts the calls at which a thread waits, wakes, sends, or receives. Native code between two calls decides what the software computes and which bytes it sends. Declared models decide when the next call completes.</p></div>
+<div class="card reveal"><div class="icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h16" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="10" r="2" fill="currentColor"/><circle cx="12" cy="10" r="2" fill="currentColor"/><path d="M15 6l3 4-3 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div><h3>One timeline for computation and communication</h3><p>An event queue orders thread progress, processor service, and packet delivery by virtual time. Virtual time advances only through CPU costs and declared models, so slow native code delays the experiment in wall-clock time and leaves its modeled timing unchanged.</p></div>
+<div class="card reveal"><div class="icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h10v14H5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 7h4M8 10h4M8 13h2" stroke="currentColor" stroke-width="1.6"/></svg></div><h3>Fix the inputs of a comparison</h3><p>A run configuration declares the program, its external inputs, processor resources, CPU cost profiles, link and channel models, model seeds, the initial plant state, and the rule that orders simultaneous events. Load on the development machine is not an input.</p></div>
+</div>

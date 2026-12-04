@@ -1,0 +1,620 @@
+{
+  "panels": [
+    {
+      "study": "E8",
+      "label": "Queue depth: sink median",
+      "unit": "ms",
+      "log": true,
+      "points": [
+        {
+          "device": "Laptop A",
+          "cell": "SS depth 2 held-out",
+          "native_lo": 734.255219,
+          "native_hi": 890.4231565,
+          "native_mean": 763.3334394375,
+          "emu": 842.7003775000001
+        },
+        {
+          "device": "Laptop A",
+          "cell": "ST depth 2 held-out",
+          "native_lo": 935.511545,
+          "native_hi": 948.922209,
+          "native_mean": 942.130712875,
+          "emu": 938.86050175
+        },
+        {
+          "device": "Laptop A",
+          "cell": "TS depth 2 held-out",
+          "native_lo": 1089.4036919999999,
+          "native_hi": 1100.4075025,
+          "native_mean": 1095.0246176875,
+          "emu": 1110.7326735625
+        },
+        {
+          "device": "Laptop A",
+          "cell": "TT depth 2 held-out",
+          "native_lo": 1308.200157,
+          "native_hi": 1331.14789,
+          "native_mean": 1319.3273293749999,
+          "emu": 1329.658442125
+        },
+        {
+          "device": "Laptop B",
+          "cell": "SS depth 2 held-out",
+          "native_lo": 750.63616,
+          "native_hi": 751.775327,
+          "native_mean": 751.150518875,
+          "emu": 776.832375
+        },
+        {
+          "device": "Laptop B",
+          "cell": "ST depth 2 held-out",
+          "native_lo": 957.051999,
+          "native_hi": 957.5323735,
+          "native_mean": 957.3073056875,
+          "emu": 947.1387074375
+        },
+        {
+          "device": "Laptop B",
+          "cell": "TS depth 2 held-out",
+          "native_lo": 1114.4037545,
+          "native_hi": 1260.260602,
+          "native_mean": 1146.6947450625,
+          "emu": 1177.237899625
+        },
+        {
+          "device": "Laptop B",
+          "cell": "TT depth 2 held-out",
+          "native_lo": 1332.91088,
+          "native_hi": 1370.662926,
+          "native_mean": 1337.869130125,
+          "emu": 1328.219341375
+        },
+        {
+          "device": "Embedded device",
+          "cell": "SS depth 2 held-out",
+          "native_lo": 1304.610016,
+          "native_hi": 1559.2636,
+          "native_mean": 1357.9999739999998,
+          "emu": 1280.027693
+        },
+        {
+          "device": "Embedded device",
+          "cell": "ST depth 2 held-out",
+          "native_lo": 1662.099232,
+          "native_hi": 1663.814784,
+          "native_mean": 1663.343324,
+          "emu": 1637.0086565000001
+        },
+        {
+          "device": "Embedded device",
+          "cell": "TS depth 2 held-out",
+          "native_lo": 1935.3066720000002,
+          "native_hi": 2168.321504,
+          "native_mean": 1973.2048340000001,
+          "emu": 1909.22854
+        },
+        {
+          "device": "Embedded device",
+          "cell": "TT depth 2 held-out",
+          "native_lo": 2313.6251519999996,
+          "native_hi": 2407.025936,
+          "native_mean": 2379.510008,
+          "emu": 2287.31755775
+        },
+        {
+          "device": "Desktop",
+          "cell": "SS depth 2 held-out",
+          "native_lo": 601.59301,
+          "native_hi": 718.0811014999999,
+          "native_mean": 627.1249353125,
+          "emu": 591.856811875
+        },
+        {
+          "device": "Desktop",
+          "cell": "ST depth 2 held-out",
+          "native_lo": 766.610443,
+          "native_hi": 767.083875,
+          "native_mean": 766.8358571250001,
+          "emu": 760.39136375
+        },
+        {
+          "device": "Desktop",
+          "cell": "TS depth 2 held-out",
+          "native_lo": 892.644869,
+          "native_hi": 893.063868,
+          "native_mean": 892.8574645,
+          "emu": 970.8191085
+        },
+        {
+          "device": "Desktop",
+          "cell": "TT depth 2 held-out",
+          "native_lo": 1067.374504,
+          "native_hi": 1068.110599,
+          "native_mean": 1067.7647659375,
+          "emu": 1057.823727
+        }
+      ],
+      "count": 16
+    },
+    {
+      "study": "E6",
+      "label": "Executor policy: chain mean",
+      "unit": "s",
+      "log": true,
+      "points": [
+        {
+          "device": "Laptop A",
+          "cell": "Default chain1",
+          "native_lo": 2.4849346086666664,
+          "native_hi": 3.17032751,
+          "native_mean": 2.9284940571666667,
+          "emu": 2.8876453110833333
+        },
+        {
+          "device": "Laptop A",
+          "cell": "FP chain1",
+          "native_lo": 0.9969505540909092,
+          "native_hi": 1.0270031631818182,
+          "native_mean": 1.0122608099431818,
+          "emu": 1.0293833497083333
+        },
+        {
+          "device": "Laptop A",
+          "cell": "EDF chain1",
+          "native_lo": 2.401547104,
+          "native_hi": 2.8290189342499996,
+          "native_mean": 2.61676791421875,
+          "emu": 2.40018139021875
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Default chain1",
+          "native_lo": 2.5898854963333333,
+          "native_hi": 2.799317066,
+          "native_mean": 2.7109163911666667,
+          "emu": 2.8778899671250002
+        },
+        {
+          "device": "Laptop B",
+          "cell": "FP chain1",
+          "native_lo": 1.0165397892727273,
+          "native_hi": 1.037334864181818,
+          "native_mean": 1.0230802115681819,
+          "emu": 1.026334172375
+        },
+        {
+          "device": "Laptop B",
+          "cell": "EDF chain1",
+          "native_lo": 2.4047123917500004,
+          "native_hi": 2.435775774,
+          "native_mean": 2.4128934371562503,
+          "emu": 2.40457359715625
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Default chain1",
+          "native_lo": 5.912991312,
+          "native_hi": 6.2905592,
+          "native_mean": 6.104950284,
+          "emu": 5.5209263879999995
+        },
+        {
+          "device": "Embedded device",
+          "cell": "FP chain1",
+          "native_lo": 3.1390782656000003,
+          "native_hi": 3.2104546816000004,
+          "native_mean": 3.1511844896000003,
+          "emu": 3.164725567
+        },
+        {
+          "device": "Embedded device",
+          "cell": "EDF chain1",
+          "native_lo": 5.221831551999999,
+          "native_hi": 5.235507952,
+          "native_mean": 5.22651583,
+          "emu": 5.022717252
+        },
+        {
+          "device": "Desktop",
+          "cell": "Default chain1",
+          "native_lo": 1.4499566841111111,
+          "native_hi": 1.5075815942222224,
+          "native_mean": 1.4945023620694444,
+          "emu": 1.5025244897083332
+        },
+        {
+          "device": "Desktop",
+          "cell": "FP chain1",
+          "native_lo": 0.4163336075833333,
+          "native_hi": 0.428491663,
+          "native_mean": 0.42214702353125,
+          "emu": 0.41908898184375
+        },
+        {
+          "device": "Desktop",
+          "cell": "EDF chain1",
+          "native_lo": 0.9184591964,
+          "native_hi": 1.0072188023333333,
+          "native_mean": 0.9899743008555555,
+          "emu": 0.979282875125
+        }
+      ],
+      "count": 12
+    },
+    {
+      "study": "E9",
+      "label": "Timer releases: missed",
+      "unit": "%",
+      "log": false,
+      "points": [
+        {
+          "device": "Laptop A",
+          "cell": "Default 60%",
+          "native_lo": 5.3886925795053005,
+          "native_hi": 6.283185840707965,
+          "native_mean": 5.801131211107289,
+          "emu": 4.516342756183746
+        },
+        {
+          "device": "Laptop A",
+          "cell": "Default 80%",
+          "native_lo": 9.717314487632509,
+          "native_hi": 10.777385159010601,
+          "native_mean": 10.26302417211295,
+          "emu": 9.540636042402827
+        },
+        {
+          "device": "Laptop A",
+          "cell": "Default 90%",
+          "native_lo": 11.68141592920354,
+          "native_hi": 13.33922261484099,
+          "native_mean": 12.773167547453017,
+          "emu": 11.947879858657243
+        },
+        {
+          "device": "Laptop A",
+          "cell": "Static 60%",
+          "native_lo": 7.243816254416961,
+          "native_hi": 8.584070796460177,
+          "native_mean": 8.04260217642828,
+          "emu": 4.89178445229682
+        },
+        {
+          "device": "Laptop A",
+          "cell": "Static 80%",
+          "native_lo": 12.279151943462898,
+          "native_hi": 13.33922261484099,
+          "native_mean": 12.823024484818163,
+          "emu": 10.32464664310954
+        },
+        {
+          "device": "Laptop A",
+          "cell": "Static 90%",
+          "native_lo": 14.513274336283185,
+          "native_hi": 16.25441696113074,
+          "native_mean": 15.52118186935176,
+          "emu": 13.228798586572438
+        },
+        {
+          "device": "Laptop A",
+          "cell": "Events 60%",
+          "native_lo": 0.8841732979664014,
+          "native_hi": 1.4146772767462423,
+          "native_mean": 1.093578652369928,
+          "emu": 0.6956713780918727
+        },
+        {
+          "device": "Laptop A",
+          "cell": "Events 80%",
+          "native_lo": 3.9752650176678443,
+          "native_hi": 4.597701149425287,
+          "native_mean": 4.318585135266018,
+          "emu": 3.0808303886925796
+        },
+        {
+          "device": "Laptop A",
+          "cell": "Events 90%",
+          "native_lo": 5.742049469964664,
+          "native_hi": 7.508833922261484,
+          "native_mean": 6.957485089338994,
+          "emu": 5.996024734982332
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Default 60%",
+          "native_lo": 6.448763250883392,
+          "native_hi": 6.978798586572438,
+          "native_mean": 6.70273851590106,
+          "emu": 7.564045936395759
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Default 80%",
+          "native_lo": 12.123893805309734,
+          "native_hi": 12.63250883392226,
+          "native_mean": 12.414338315769724,
+          "emu": 12.38957597173145
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Default 90%",
+          "native_lo": 15.017667844522968,
+          "native_hi": 16.25441696113074,
+          "native_mean": 15.532439257012415,
+          "emu": 15.462725538634729
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Static 60%",
+          "native_lo": 7.522123893805309,
+          "native_hi": 8.745583038869258,
+          "native_mean": 7.977715844773132,
+          "emu": 7.862190812720848
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Static 80%",
+          "native_lo": 14.134275618374557,
+          "native_hi": 15.309734513274336,
+          "native_mean": 14.562271334313143,
+          "emu": 14.012809187279153
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Static 90%",
+          "native_lo": 17.402826855123674,
+          "native_hi": 18.761061946902654,
+          "native_mean": 18.152009912755247,
+          "emu": 17.605440288939615
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Events 60%",
+          "native_lo": 0.8833922261484098,
+          "native_hi": 1.0610079575596818,
+          "native_mean": 0.916636595401674,
+          "emu": 0.894434628975265
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Events 80%",
+          "native_lo": 6.012378426171529,
+          "native_hi": 6.27208480565371,
+          "native_mean": 6.151955960046615,
+          "emu": 6.106448763250883
+        },
+        {
+          "device": "Laptop B",
+          "cell": "Events 90%",
+          "native_lo": 8.657243816254416,
+          "native_hi": 9.098939929328623,
+          "native_mean": 8.89010085199314,
+          "emu": 8.731211317418214
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Default 60%",
+          "native_lo": 11.514614703277237,
+          "native_hi": 13.487133984028395,
+          "native_mean": 12.185728515163857,
+          "emu": 11.713271597693325
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Default 80%",
+          "native_lo": 15.173025732031943,
+          "native_hi": 15.929203539823009,
+          "native_mean": 15.562618275474868,
+          "emu": 14.170353982300885
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Default 90%",
+          "native_lo": 16.63716814159292,
+          "native_hi": 18.141592920353983,
+          "native_mean": 17.30656806778117,
+          "emu": 17.035398230088497
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Static 60%",
+          "native_lo": 16.666666666666668,
+          "native_hi": 18.367346938775512,
+          "native_mean": 17.44446716270135,
+          "emu": 14.047088096523556
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Static 80%",
+          "native_lo": 19.326241134751772,
+          "native_hi": 20.56737588652482,
+          "native_mean": 19.926777070218943,
+          "emu": 16.72566371681416
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Static 90%",
+          "native_lo": 23.31560283687943,
+          "native_hi": 23.957409050576754,
+          "native_mean": 23.55617200626782,
+          "emu": 22.013274336283185
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Events 60%",
+          "native_lo": 3.100088573959256,
+          "native_hi": 4.17036379769299,
+          "native_mean": 3.7912142228783883,
+          "emu": 4.134879462923406
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Events 80%",
+          "native_lo": 6.299911268855368,
+          "native_hi": 8.16326530612245,
+          "native_mean": 7.104753790704431,
+          "emu": 6.335688520613757
+        },
+        {
+          "device": "Embedded device",
+          "cell": "Events 90%",
+          "native_lo": 7.971656333038087,
+          "native_hi": 9.50266429840142,
+          "native_mean": 8.812205757717198,
+          "emu": 8.090185676392572
+        },
+        {
+          "device": "Desktop",
+          "cell": "Default 60%",
+          "native_lo": 7.332155477031802,
+          "native_hi": 7.420494699646643,
+          "native_mean": 7.354240282685512,
+          "emu": 7.332155477031802
+        },
+        {
+          "device": "Desktop",
+          "cell": "Default 80%",
+          "native_lo": 13.074204946996467,
+          "native_hi": 13.074204946996467,
+          "native_mean": 13.074204946996467,
+          "emu": 14.134275618374557
+        },
+        {
+          "device": "Desktop",
+          "cell": "Default 90%",
+          "native_lo": 17.699115044247787,
+          "native_hi": 17.787610619469028,
+          "native_mean": 17.71017699115044,
+          "emu": 17.699115044247787
+        },
+        {
+          "device": "Desktop",
+          "cell": "Static 60%",
+          "native_lo": 7.597173144876325,
+          "native_hi": 7.597173144876325,
+          "native_mean": 7.597173144876325,
+          "emu": 7.597173144876325
+        },
+        {
+          "device": "Desktop",
+          "cell": "Static 80%",
+          "native_lo": 14.664310954063604,
+          "native_hi": 15.017667844522968,
+          "native_mean": 14.730565371024735,
+          "emu": 16.25441696113074
+        },
+        {
+          "device": "Desktop",
+          "cell": "Static 90%",
+          "native_lo": 23.451327433628318,
+          "native_hi": 44.83985765124555,
+          "native_mean": 27.485513179857023,
+          "emu": 19.292035398230087
+        },
+        {
+          "device": "Desktop",
+          "cell": "Events 60%",
+          "native_lo": 0.7950530035335689,
+          "native_hi": 0.8833922261484098,
+          "native_mean": 0.806095406360424,
+          "emu": 0.7950530035335689
+        },
+        {
+          "device": "Desktop",
+          "cell": "Events 80%",
+          "native_lo": 6.978798586572438,
+          "native_hi": 7.067137809187279,
+          "native_mean": 7.0347819091269805,
+          "emu": 6.5371024734982335
+        },
+        {
+          "device": "Desktop",
+          "cell": "Events 90%",
+          "native_lo": 8.576480990274094,
+          "native_hi": 8.753315649867375,
+          "native_mean": 8.620689655172415,
+          "emu": 8.576480990274094
+        }
+      ],
+      "count": 36
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Configurations",
+      "value": "156",
+      "macro": "AbsConfigs",
+      "product": "156 configurations × 8 seeds × 2 runs",
+      "note": "Input matrix."
+    },
+    {
+      "label": "Executor conclusions agree",
+      "value": "360",
+      "macro": "AbsExecAgree",
+      "product": "4 device profiles × 90 executor comparisons",
+      "note": "Conclusion comparisons, not repeat pairs."
+    }
+  ],
+  "repeat_matrix": {
+    "families": [
+      "Family 1",
+      "Family 2",
+      "Family 3",
+      "Family 4",
+      "Family 5",
+      "Family 6",
+      "Family 7",
+      "Family 8",
+      "Family 9",
+      "Family 10",
+      "Family 11",
+      "Family 12",
+      "Family 13"
+    ],
+    "variants": [
+      "Variant 1",
+      "Variant 2"
+    ],
+    "distributions": [
+      "Jazzy",
+      "Humble"
+    ],
+    "middleware": [
+      "Fast DDS",
+      "Cyclone DDS",
+      "Zenoh"
+    ],
+    "seeds": 8,
+    "runs": 2,
+    "configurations": 156,
+    "provenance": {
+      "value": "1,248",
+      "macro": "AbsRepeatPairs",
+      "product": "156 configurations × 8 seeds × 2 runs"
+    }
+  },
+  "native_runs": {
+    "value": "8",
+    "macro": "ExecutorNativeRuns",
+    "product": "Each configuration: 8 real runs; 8 seeds × 2 emulated runs"
+  },
+  "model_seeds": {
+    "value": "8",
+    "macro": "ExecutorModelSeeds",
+    "product": "Each configuration: 8 real runs; 8 seeds × 2 emulated runs"
+  },
+  "executor_product": {
+    "value": "832",
+    "macro": "ReproThreeRuns",
+    "product": "Each configuration: 8 real runs; 8 seeds × 2 emulated runs"
+  },
+  "guide_percent": 10,
+  "notes": [
+    "Horizontal bars span real-run minima and maxima. Equality and relative guides match the manuscript figure.",
+    "The timer panel shows Default, Static and Events policies; RM/EDF variants are omitted from this scatter as in the manuscript.",
+    "Exact repeats concern identical declared inputs. Native parity is a separate comparison."
+  ],
+  "schema": "rs-emu-charts-v1",
+  "chart": "reproducibility"
+}

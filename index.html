@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>RS-Emu · Making Execution an Experimental Variable</title>
+<meta name="description" content="RS-Emu runs unmodified ROS 2 software natively and decides its timing on one virtual timeline from declared processor and link models.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/core/theme-init.js"></script>
+<script src="assets/js/core/md.js" defer></script>
+<script src="assets/js/core/core.js" defer></script>
+<script src="assets/js/core/media.js" defer></script>
+<script src="assets/js/core/blocks.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" role="banner">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="RS-Emu home">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 7h6M4.5 10h11M4.5 13h8" stroke="currentColor" stroke-width="1.6"/></svg>
+      RS-Emu<small>Robot System Emulator</small>
+    </a>
+    <button class="icon-btn menu-btn" type="button" aria-controls="navlinks" aria-expanded="false" aria-label="Open section menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="#play">Try it</a></li>
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#workloads">Workloads</a></li>
+      <li><a href="#studio">Studio</a></li>
+      <li><a href="#repeat">Repeatability</a></li>
+      <li><a href="#interventions">Interventions</a></li>
+      <li><a href="#fidelity">Fidelity</a></li>
+      <li><a href="#diagnostics">Diagnostics</a></li>
+      <li><a href="#scale">Cost &amp; scale</a></li>
+      <li><a href="#limits">Limits</a></li>
+      <li><a href="#artifact">Artifact</a></li>
+      <li><a href="#data">Data</a></li>
+      <li><a href="#runs">Runs</a></li>
+    </ul>
+    <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15zm0 1.6v11.8a5.9 5.9 0 0 1 0-11.8z" fill="currentColor"/></svg>
+    </button>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" aria-labelledby="title">
+  <div class="wrap">
+    <div class="hero-head">
+      <div>
+        <div class="name"><b>RS-Emu</b><span>Robot System Emulator</span><span>Supplementary material &middot; anonymous submission</span></div>
+        <h1 id="title">Making Execution an <em>Experimental Variable</em> in Distributed Robot Software Systems</h1>
+        <div class="pitch" data-content="hero"><p>RS-Emu runs unmodified ROS&nbsp;2 software natively and decides its timing on one virtual timeline, so execution becomes a controlled variable, like physics.</p></div>
+      </div>
+      <aside class="hero-side" aria-label="Start here">
+        <div><div class="label">Start here</div>
+          <div class="hero-ctas"><a class="btn btn-primary" href="#how">How it works <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a><a class="btn" href="#play">Try it</a><a class="btn" href="#runs">Runs</a><a class="btn" href="#artifact">Artifact</a></div></div>
+        <div><div class="label">Covers</div><div class="tags-inline" data-content="hero-covers"></div></div>
+      </aside>
+    </div>
+    <div class="hero-panel">
+      <div class="panel-title"><b>Studio replay</b><span class="hero-cond" data-hero-cond>recorded run</span></div>
+      <div class="hero-media" data-mount="media:hero" data-eager data-optional>
+        <div class="media-placeholder" aria-hidden="true">
+          <svg viewBox="0 0 640 330" role="presentation">
+            <g font-family="JetBrains Mono, monospace" font-size="10" fill="#8D95A1"><text x="20" y="64">host A</text><text x="20" y="134">host B</text><text x="20" y="204">host C</text><text x="20" y="290">virtual time</text></g>
+            <g stroke="#34363B" stroke-width="1"><line x1="80" y1="60" x2="620" y2="60"/><line x1="80" y1="130" x2="620" y2="130"/><line x1="80" y1="200" x2="620" y2="200"/><line x1="80" y1="286" x2="620" y2="286" stroke="#4A4D54"/></g>
+            <g fill="#ECE9E1" fill-opacity=".85"><rect x="100" y="51" width="70" height="18"/><rect x="230" y="51" width="40" height="18"/><rect x="420" y="51" width="90" height="18"/><rect x="180" y="121" width="60" height="18"/><rect x="330" y="121" width="80" height="18"/><rect x="540" y="121" width="50" height="18"/><rect x="140" y="191" width="50" height="18"/><rect x="280" y="191" width="110" height="18"/><rect x="470" y="191" width="60" height="18"/></g>
+            <g stroke="#FFB68C" stroke-width="1.4" fill="none"><path d="M170 69 L180 121"/><path d="M270 69 L280 191"/><path d="M410 139 L420 60"/><path d="M390 209 L540 139"/></g>
+            <line x1="350" y1="36" x2="350" y2="296" stroke="#FFB68C" stroke-dasharray="3 4"/>
+          </svg>
+        </div>
+        <div class="caption"><span>One virtual timeline for every host, thread, and link</span><span>Illustrative</span></div>
+      </div>
+    </div>
+    <div class="metrics" data-cards aria-label="Headline results"></div>
+  </div>
+</section>
+
+<!-- ============ PLAYGROUND ============ -->
+<section class="sec" id="play" aria-labelledby="play-h">
+  <div class="wrap">
+    <div class="sec-head" id="play-h"><div class="eyebrow">Playground</div></div>
+    <div class="play-frame" data-mount="playground" data-optional><div class="play-placeholder"><div class="label">RS-Emu Studio</div><p>Choose a recorded deployment and step through its physical world, scheduler and network.</p><a href="playground/">Open the playground</a></div></div>
+  </div>
+</section>
+<!-- ============ 1 PROBLEM ============ -->
+<section class="sec" id="problem" aria-labelledby="problem-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="problem" data-num="01" id="problem-h"><div class="eyebrow"><span class="num">01</span>The execution gap</div><h2>Simulation models the robot. Nothing models how its software runs.</h2></div>
+    <div class="split">
+      <div class="prose" data-content="problem"></div>
+      <figure class="figure" data-figure="layers">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="arch:layers" data-optional data-print="media/arch/execution-gap.png"></div>
+        <figcaption></figcaption>
+      </figure>
+    </div>
+    <div class="stack"><div data-content="problem-obstacles"></div></div>
+  </div>
+</section>
+
+<!-- ============ 2 HOW IT WORKS ============ -->
+<section class="sec band" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="how" data-num="02" id="how-h"><div class="eyebrow"><span class="num">02</span>How RS-Emu works</div><h2>Native computation decides what. Declared models decide when.</h2></div>
+    <div class="stack">
+      <div data-content="how"></div>
+      <figure class="figure" data-figure="arch">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="arch" data-print="media/arch/layers-drilldown.png"><div class="mount-loading">Loading interactive architecture</div></div>
+        <figcaption></figcaption>
+      </figure>
+      <figure class="figure" data-figure="principle">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="arch:principle" data-optional data-print="media/arch/walkthrough-final.png"></div>
+        <figcaption></figcaption>
+      </figure>
+      <div data-content="how-details"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 WORKLOADS ============ -->
+<section class="sec" id="workloads" aria-labelledby="workloads-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="workloads" data-num="03" id="workloads-h"><div class="eyebrow"><span class="num">03</span>Workloads and coverage</div><h2>Stock robot software, from demos to a ten-vehicle swarm.</h2></div>
+    <div class="stack">
+      <div class="prose" data-content="workloads"></div>
+      <figure class="figure" data-figure="coverage">
+          <div class="figure-head"></div>
+          <div class="figure-body flush" data-mount="chart:coverage" data-optional><div data-content="coverage-table"></div></div>
+          <figcaption></figcaption>
+        </figure>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4 STUDIO ============ -->
+<section class="sec band" id="studio" aria-labelledby="studio-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="studio" data-num="04" id="studio-h"><div class="eyebrow"><span class="num">04</span>Studio</div><h2>See every host, link, and core at one instant of virtual time.</h2></div>
+    <div class="stack">
+      <div data-content="studio"></div>
+      <div class="grid-2">
+        <figure class="figure" data-figure="studio-tb3"><div class="figure-head"></div><div class="figure-body flush" data-mount="media:clip:studio-tb3-panels" data-optional></div><figcaption></figcaption></figure>
+        <figure class="figure" data-figure="studio-swarm"><div class="figure-head"></div><div class="figure-body flush" data-mount="media:clip:studio-swarm-panels" data-optional></div><figcaption></figcaption></figure>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5 REPEATABILITY ============ -->
+<section class="sec" id="repeat" aria-labelledby="repeat-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="repeat" data-num="05" id="repeat-h"><div class="eyebrow"><span class="num">05</span>Repeatable experiments</div><h2>Same inputs, same run.</h2></div>
+    <div class="stack">
+      <div class="split">
+        <div class="prose" data-content="repeat"></div>
+        <figure class="figure" data-figure="env">
+          <div class="figure-head"></div>
+          <div class="figure-body flush" data-mount="table:env" data-optional><div data-content="env-table"></div></div>
+          <figcaption></figcaption>
+        </figure>
+      </div>
+      <figure class="figure" data-figure="repeatmap">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="chart:repeatmap"><div class="mount-loading">Loading chart</div></div>
+        <figcaption></figcaption>
+      </figure>
+      <figure class="figure" data-figure="identity">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="table:identity" data-optional><div data-content="identity"></div></div>
+        <figcaption></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6 INTERVENTIONS ============ -->
+<section class="sec band" id="interventions" aria-labelledby="interventions-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="interventions" data-num="06" id="interventions-h"><div class="eyebrow"><span class="num">06</span>Attributable interventions</div><h2>Change one input. Find the failure. Trace its cause.</h2></div>
+    <div class="stack">
+      <div class="prose" data-content="interventions"></div>
+      <figure class="figure" data-figure="failures">
+        <div class="figure-head"></div>
+        <div class="figure-body flush" data-mount="chart:failures" data-optional><div data-content="failures-table"></div></div>
+        <figcaption></figcaption>
+      </figure>
+      <figure class="figure" data-figure="ttr">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="chart:ttr" data-optional></div>
+        <figcaption></figcaption>
+      </figure>
+      <div data-content="interventions-practice"></div>
+      <div data-mount="media:gallery:interventions" data-kinds="^comparison-timer|^paper-nav2|^paper-ros2-control" data-optional></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7 FIDELITY ============ -->
+<section class="sec" id="fidelity" aria-labelledby="fidelity-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="fidelity" data-num="07" id="fidelity-h"><div class="eyebrow"><span class="num">07</span>Deployment conditions</div><h2>Measured profiles preserve the conclusions of real execution.</h2></div>
+    <div class="stack">
+      <div class="prose" data-content="fidelity"></div>
+      <figure class="figure" data-figure="repro">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="chart:repro"><div class="mount-loading">Loading chart</div></div>
+        <figcaption></figcaption>
+      </figure>
+      <div class="grid-2">
+        <figure class="figure" data-figure="cpuoff"><div class="figure-head"></div><div class="figure-body" data-mount="chart:cpuoff" data-optional><div data-content="cpuoff"></div></div><figcaption></figcaption></figure>
+        <figure class="figure" data-figure="wifi"><div class="figure-head"></div><div class="figure-body" data-mount="chart:wifi" data-optional><div data-content="wifi"></div></div><figcaption></figcaption></figure>
+      </div>
+      <figure class="figure" data-figure="fidelity-grid">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="chart:fidelity" data-optional></div>
+        <figcaption></figcaption>
+      </figure>
+      <figure class="figure" data-figure="timing">
+        <div class="figure-head"></div>
+        <div class="figure-body flush" data-mount="chart:timing" data-optional><div data-content="timing-table"></div></div>
+        <figcaption></figcaption>
+      </figure>
+      <figure class="figure" data-figure="quota">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="chart:quota" data-optional><div data-content="quota"></div></div>
+        <figcaption></figcaption>
+      </figure>
+      <div data-mount="media:gallery:fidelity" data-kinds="^compare-nav2-device-quota" data-optional></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 DIAGNOSTICS ============ -->
+<section class="sec band" id="diagnostics" aria-labelledby="diagnostics-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="diagnostics" data-num="08" id="diagnostics-h"><div class="eyebrow"><span class="num">08</span>Resource effects</div><h2>Real execution and RS-Emu, side by side.</h2></div>
+    <div class="stack">
+      <div class="prose" data-content="diagnostics"></div>
+      <div data-mount="table:resource" data-optional><div data-block="resource-cards"></div></div>
+      <div data-mount="media:gallery:diagnostics" data-kinds="^compare-discovery|^compare-fragment" data-optional></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9 COST & SCALE ============ -->
+<section class="sec" id="scale" aria-labelledby="scale-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="scale" data-num="09" id="scale-h"><div class="eyebrow"><span class="num">09</span>Cost and scale</div><h2>Many hosts and many experiments on one machine.</h2></div>
+    <div class="stack">
+      <div class="prose" data-content="scale"></div>
+      <figure class="figure" data-figure="costscale">
+        <div class="figure-head"></div>
+        <div class="figure-body" data-mount="chart:costscale"><div class="mount-loading">Loading chart</div></div>
+        <figcaption></figcaption>
+      </figure>
+      <div data-content="scale-details"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 LIMITS ============ -->
+<section class="sec band" id="limits" aria-labelledby="limits-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="limits" data-num="10" id="limits-h"><div class="eyebrow"><span class="num">10</span>Scope and conditions</div><h2>Where the results apply.</h2></div>
+    <div data-content="limits"></div>
+  </div>
+</section>
+
+<!-- ============ 11 ARTIFACT ============ -->
+<section class="sec" id="artifact" aria-labelledby="artifact-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="artifact" data-num="11" id="artifact-h"><div class="eyebrow"><span class="num">11</span>Artifact</div><h2>Run it yourself.</h2></div>
+    <div class="split">
+      <div class="prose" data-content="artifact"></div>
+      <div class="terminal" aria-label="Quick start"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div data-content="artifact-quickstart"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12 DATA ============ -->
+<section class="sec band" id="data" aria-labelledby="data-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="data" data-num="12" id="data-h"><div class="eyebrow"><span class="num">12</span>Data</div><h2>Every number on this page, with its source.</h2></div>
+    <div class="stack">
+      <div class="prose" data-content="data"></div>
+      <div data-mount="data:index" data-optional></div>
+    </div>
+  </div>
+</section>
+<!-- ============ RUNS (gallery) ============ -->
+<section class="sec" id="runs" aria-labelledby="runs-h">
+  <div class="wrap">
+    <div class="sec-head" data-content-head="runs" id="runs-h"><div class="eyebrow">Recorded runs</div><h2>Every clip is one emulated run.</h2></div>
+    <div data-mount="media:gallery:all" data-filter data-overview data-page="24" data-optional></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div><h4>RS-Emu</h4>Supplementary page for an anonymous submission. Text follows the manuscript; every number is generated from the manuscript macro file and figure data (hover a number for its run product and source line).</div>
+    <div><h4>Provenance</h4><a href="data/macros.json">data/macros.json</a><br><a href="data/index.json">data/index.json</a><br><a href="media/manifest.json">media/manifest.json</a></div>
+    <div><h4>Type &amp; licences</h4>Inter, JetBrains Mono, Source Serif 4 (SIL OFL 1.1)<br>Three.js (MIT) · robot meshes (Apache-2.0)<br><a href="assets/vendor/LICENSES.md">assets/vendor/LICENSES.md</a><br><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+<noscript><div class="wrap" style="padding:16px 0">This page renders its text, numbers, and figures with JavaScript. Please enable JavaScript to view it.</div></noscript>
+</body>
+</html>

@@ -1,0 +1,12 @@
+OpenMANIPULATOR-X robot meshes and model transforms
+Source: ROBOTIS OpenMANIPULATOR 5.1.4, open_manipulator_description.
+
+TurtleBot3 Burger robot meshes
+Source: ROBOTIS MuJoCo Menagerie, robotis_tb3; original TurtleBot3 robot visuals.
+
+Licensed under the Apache License, Version 2.0.
+See LICENSE-Apache-2.0.txt in this directory.
+
+Changes: binary indexed triangle conversion, meter scaling, and compact scene manifests.
+Mesh triangle order, winding, and source transforms are retained.
+STL descriptive headers are omitted.

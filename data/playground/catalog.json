@@ -1,0 +1,138 @@
+{
+  "schema": "rs-emu-playground-v1",
+  "scenarios": [
+    {
+      "id": "nav2-motion",
+      "title": "Nav2 / TurtleBot3",
+      "description": "Move a robot through a recorded Gazebo world and follow execution, packet delivery and navigation results at the same virtual cursor.",
+      "default_variant": "nav2-motion-robot-d1",
+      "variants": [
+        {
+          "id": "nav2-motion-edge-d1",
+          "title": "Nav2 on edge · 1 ms links",
+          "file": "nav2-motion-edge-d1.json",
+          "robots": 1,
+          "delay_ms": 1,
+          "loss_pct": 0,
+          "placement": "Nav2 stack on edge",
+          "node_hosts": {
+            "node0": "plant",
+            "node1": "plant",
+            "node5": "plant",
+            "node2": "robot1",
+            "node4": "robot1",
+            "node3": "edge"
+          },
+          "mission": {
+            "goal_receipt_ns": "13232877755",
+            "result_receipt_ns": "17685463685",
+            "result_status": 4,
+            "goal_to_result_ns": "4452585930"
+          }
+        },
+        {
+          "id": "nav2-motion-robot-d1",
+          "title": "Nav2 on robot · 1 ms links",
+          "file": "nav2-motion-robot-d1.json",
+          "robots": 1,
+          "delay_ms": 1,
+          "loss_pct": 0,
+          "placement": "Nav2 stack on robot",
+          "node_hosts": {
+            "node0": "plant",
+            "node1": "plant",
+            "node5": "plant",
+            "node2": "robot1",
+            "node3": "robot1",
+            "node4": "robot1"
+          },
+          "mission": {
+            "goal_receipt_ns": "13233108380",
+            "result_receipt_ns": "17674461930",
+            "result_status": 4,
+            "goal_to_result_ns": "4441353550"
+          }
+        },
+        {
+          "id": "nav2-motion-robot-d100",
+          "title": "Nav2 on robot · 100 ms links",
+          "file": "nav2-motion-robot-d100.json",
+          "robots": 1,
+          "delay_ms": 100,
+          "loss_pct": 0,
+          "placement": "Nav2 stack on robot",
+          "node_hosts": {
+            "node0": "plant",
+            "node1": "plant",
+            "node5": "plant",
+            "node2": "robot1",
+            "node3": "robot1",
+            "node4": "robot1"
+          },
+          "mission": {
+            "goal_receipt_ns": "13332048715",
+            "result_receipt_ns": "18083561125",
+            "result_status": 4,
+            "goal_to_result_ns": "4751512410"
+          }
+        }
+      ],
+      "default_landmark": "Navigation goal sent"
+    },
+    {
+      "id": "moveit-motion",
+      "title": "MoveIt / OpenMANIPULATOR-X",
+      "description": "Follow six recorded manipulation goals, measured arm motion and execution across robot and edge deployments.",
+      "default_variant": "moveit-robot",
+      "default_landmark": "Goal 1 observed",
+      "variants": [
+        {
+          "id": "moveit-robot",
+          "title": "MoveIt on robot",
+          "file": "moveit-robot.json",
+          "robots": 1,
+          "delay_ms": 0,
+          "loss_pct": 0,
+          "placement": "MoveIt on robot",
+          "node_hosts": {
+            "node0": "robot",
+            "node1": "robot",
+            "node2": "robot",
+            "node3": "robot",
+            "node4": "robot",
+            "node5": "robot"
+          },
+          "task_summary": {
+            "goal_count": 6,
+            "succeeded_goals": 6,
+            "controller_successful_goals": 6,
+            "scope": "recording-wide"
+          }
+        },
+        {
+          "id": "moveit-edge-d20",
+          "title": "MoveIt on edge · 20 ms link",
+          "file": "moveit-edge-d20.json",
+          "robots": 1,
+          "delay_ms": 20,
+          "loss_pct": 0,
+          "placement": "MoveIt on edge",
+          "node_hosts": {
+            "node0": "robot",
+            "node1": "robot",
+            "node2": "robot",
+            "node3": "edge",
+            "node4": "robot",
+            "node5": "robot"
+          },
+          "task_summary": {
+            "goal_count": 6,
+            "succeeded_goals": 6,
+            "controller_successful_goals": 6,
+            "scope": "recording-wide"
+          }
+        }
+      ]
+    }
+  ]
+}

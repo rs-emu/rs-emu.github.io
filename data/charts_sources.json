@@ -1,0 +1,50 @@
+{
+  "schema": "rs-emu-charts-v1",
+  "inputs": [
+    {
+      "file": "numbers_final.tex",
+      "bytes": 56741,
+      "sha256": "882f7ec8ee4973ab5d26110991728a25235725a356beeaed85d2bea97afddd82"
+    },
+    {
+      "file": "figs/data/repro_devices.csv",
+      "bytes": 63509,
+      "sha256": "d5b768c2f25e6b02f030dce743acfbab67f48e25aa91752bcddd223e4742bcab"
+    },
+    {
+      "file": "figs/data/costscale_v2.csv",
+      "bytes": 239,
+      "sha256": "fbb6efe90e5786729e99c7140804903c9c68f0aca51b41c02c409b04dbf4130d"
+    },
+    {
+      "file": "figs/data/scale_v2.csv",
+      "bytes": 259,
+      "sha256": "3d668c080f16d4f07560ec7752d570d6fba89488f44cf86bd6fd42fe6f33e719"
+    },
+    {
+      "file": "figs/data/scale_uniform_summary_final.csv",
+      "bytes": 1704,
+      "sha256": "23105074723a535812f023ba623567a8b971b678049c30c396e1f50b9b03fda1"
+    },
+    {
+      "file": "figs/data/throughput_v2.csv",
+      "bytes": 276,
+      "sha256": "4f47e99cc76be52ea258fb5bc37b2a693950b1c66a8e63028a9d9831a00e4bff"
+    },
+    {
+      "file": "figs/data/ttr_uniform_summary_final.csv",
+      "bytes": 3023,
+      "sha256": "fcd804e8e9619a8cd63339cf834545d4e23756dfd5ace993c94ab548f4086984"
+    }
+  ],
+  "excluded": [
+    "Predicted/preliminary fidelity grid",
+    "Historical repeat map with planned cells",
+    "Draft and backup datasets"
+  ],
+  "missing": [
+    "Per-configuration wired numeric verdicts",
+    "Research-workload native/emulator outcome macros"
+  ],
+  "method": "Explicit macro selection and CSV field allowlists; no raw paths or timestamps exported."
+}

@@ -1,0 +1,5 @@
+workload,virtual_s_per_wall_s
+"RSLCPP, 1 process",1258.335050714001
+"RS-Emu, 1 process",177.77674597548742
+"RS-Emu, events exec",385.53497566495673
+"RS-Emu, 2 proc. Cyclone",175.81236923373308

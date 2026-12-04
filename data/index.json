@@ -1,0 +1,71 @@
+{
+ "files": [
+  {
+   "path": "data/macros.json",
+   "rows": 212,
+   "description": "Every number on the page: macro name, value, run product, and line in the manuscript macro file"
+  },
+  {
+   "path": "data/csv/executor_studies.csv",
+   "rows": 144,
+   "columns": [
+    "study",
+    "panel",
+    "cell",
+    "machine",
+    "native_lo",
+    "native_hi",
+    "native_mean",
+    "rsemu"
+   ],
+   "description": "Executor studies: real execution (min, max, mean) against RS-Emu per machine and cell",
+   "figure": "repro"
+  },
+  {
+   "path": "data/csv/cost_virtual_per_wall.csv",
+   "rows": 4,
+   "columns": [
+    "workload",
+    "virtual_over_wall"
+   ],
+   "description": "Virtual seconds per wall-clock second by workload",
+   "figure": "costscale"
+  },
+  {
+   "path": "data/charts_fidelity.json",
+   "rows": 6,
+   "description": "Generated fidelity chart data with macro products.",
+   "figure": "fidelity"
+  },
+  {
+   "path": "data/charts_reproducibility.json",
+   "rows": 2,
+   "description": "Generated reproducibility chart data with macro products.",
+   "figure": "repro"
+  },
+  {
+   "path": "data/charts_diagnostics.json",
+   "rows": 0,
+   "description": "Generated diagnostics chart data with macro products.",
+   "figure": "failures"
+  },
+  {
+   "path": "data/charts_cost-scale.json",
+   "rows": 7,
+   "description": "Generated cost-scale chart data with macro products.",
+   "figure": "costscale"
+  },
+  {
+   "path": "data/charts_coverage.json",
+   "rows": 14,
+   "description": "Generated coverage chart data with macro products.",
+   "figure": "coverage"
+  },
+  {
+   "path": "data/charts_sources.json",
+   "rows": 7,
+   "description": "Chart input SHA-256 integrity manifest.",
+   "figure": "data"
+  }
+ ]
+}

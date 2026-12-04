@@ -1,0 +1,458 @@
+{
+  "rates": [
+    {
+      "label": "RSLCPP, 1 process",
+      "value": 1258.335050714001,
+      "display": {
+        "value": "1,258",
+        "macro": "RslRate",
+        "product": "1 configuration × 5 timing blocks"
+      }
+    },
+    {
+      "label": "RS-Emu, 1 process",
+      "value": 177.77674597548742,
+      "display": {
+        "value": "178",
+        "macro": "EmuOneRate",
+        "product": "1 configuration × 5 timing blocks"
+      }
+    },
+    {
+      "label": "RS-Emu, events exec.",
+      "value": 385.53497566495673,
+      "display": {
+        "value": "386",
+        "macro": "EmuEventsRate",
+        "product": "1 configuration × 5 timing blocks"
+      }
+    },
+    {
+      "label": "RS-Emu, 2 proc. Cyclone",
+      "value": 175.81236923373308,
+      "display": {
+        "value": "176",
+        "macro": "EmuTwoRate",
+        "product": "1 configuration × 5 timing blocks"
+      }
+    }
+  ],
+  "scale": [
+    {
+      "hosts": 1,
+      "serial": 0.1867,
+      "parallel": 0.1759
+    },
+    {
+      "hosts": 2,
+      "serial": 0.2276,
+      "parallel": 0.2076
+    },
+    {
+      "hosts": 4,
+      "serial": 0.3351,
+      "parallel": 0.2312
+    },
+    {
+      "hosts": 8,
+      "serial": 0.5871,
+      "parallel": 0.3597
+    },
+    {
+      "hosts": 16,
+      "serial": 1.4324,
+      "parallel": 0.849
+    },
+    {
+      "hosts": 32,
+      "serial": 4.4649,
+      "parallel": 3.591
+    }
+  ],
+  "scale_blocks": [
+    {
+      "hosts": 1,
+      "mode": "serial",
+      "n": 5,
+      "median_s": 0.57330564,
+      "min_s": 0.540326174,
+      "max_s": 0.967621427
+    },
+    {
+      "hosts": 1,
+      "mode": "parallel",
+      "n": 5,
+      "median_s": 0.540040904,
+      "min_s": 0.527182232,
+      "max_s": 0.543821786
+    },
+    {
+      "hosts": 2,
+      "mode": "serial",
+      "n": 5,
+      "median_s": 0.698973318,
+      "min_s": 0.686423222,
+      "max_s": 0.701477206
+    },
+    {
+      "hosts": 2,
+      "mode": "parallel",
+      "n": 5,
+      "median_s": 0.637546097,
+      "min_s": 0.63541782,
+      "max_s": 0.648770253
+    },
+    {
+      "hosts": 4,
+      "mode": "serial",
+      "n": 5,
+      "median_s": 1.029020447,
+      "min_s": 1.021176253,
+      "max_s": 1.043788519
+    },
+    {
+      "hosts": 4,
+      "mode": "parallel",
+      "n": 5,
+      "median_s": 0.709968923,
+      "min_s": 0.706910705,
+      "max_s": 0.71629219
+    },
+    {
+      "hosts": 8,
+      "mode": "serial",
+      "n": 5,
+      "median_s": 1.802626483,
+      "min_s": 1.770794694,
+      "max_s": 1.831501086
+    },
+    {
+      "hosts": 8,
+      "mode": "parallel",
+      "n": 5,
+      "median_s": 1.104454045,
+      "min_s": 1.093967338,
+      "max_s": 1.111955437
+    },
+    {
+      "hosts": 16,
+      "mode": "serial",
+      "n": 5,
+      "median_s": 4.398201566,
+      "min_s": 4.353109291,
+      "max_s": 4.483036838
+    },
+    {
+      "hosts": 16,
+      "mode": "parallel",
+      "n": 5,
+      "median_s": 2.60687587,
+      "min_s": 2.565810368,
+      "max_s": 2.696198194
+    },
+    {
+      "hosts": 32,
+      "mode": "serial",
+      "n": 5,
+      "median_s": 13.709387312,
+      "min_s": 13.649413564,
+      "max_s": 13.759573629
+    },
+    {
+      "hosts": 32,
+      "mode": "parallel",
+      "n": 5,
+      "median_s": 11.026231181,
+      "min_s": 10.792194167,
+      "max_s": 11.155526166
+    }
+  ],
+  "throughput": [
+    {
+      "mode": "Real execution",
+      "k": 1,
+      "value": 666.0894060784599
+    },
+    {
+      "mode": "Parallel",
+      "k": 1,
+      "value": 14557.407675246252
+    },
+    {
+      "mode": "Serial",
+      "k": 1,
+      "value": 14004.690932035732
+    },
+    {
+      "mode": "Real execution",
+      "k": 20,
+      "value": 12894.03114679512
+    },
+    {
+      "mode": "Parallel",
+      "k": 20,
+      "value": 144902.27691223353
+    },
+    {
+      "mode": "Serial",
+      "k": 20,
+      "value": 114493.0499307627
+    }
+  ],
+  "ttr": [
+    {
+      "label": "Nav2 shutdown",
+      "mode": "Serial",
+      "median": 28.268954936007503,
+      "min": 28.09526730509242,
+      "max": 28.80159788473975,
+      "blocks": 5,
+      "display": {
+        "value": "28.27",
+        "macro": "TtrNavBlind",
+        "product": "5 timing blocks per search mode"
+      }
+    },
+    {
+      "label": "Nav2 shutdown",
+      "mode": "Concurrent search",
+      "median": 5.071150874020532,
+      "min": 4.893685918999836,
+      "max": 6.320527900010347,
+      "blocks": 5,
+      "display": {
+        "value": "5.07",
+        "macro": "TtrNavKeight",
+        "product": "5 timing blocks per search mode"
+      }
+    },
+    {
+      "label": "ros2_control",
+      "mode": "Serial",
+      "median": 14.901344390935265,
+      "min": 14.843641281011514,
+      "max": 15.118348168034572,
+      "blocks": 5,
+      "display": {
+        "value": "14.90",
+        "macro": "TtrControlBlind",
+        "product": "5 timing blocks per search mode"
+      }
+    },
+    {
+      "label": "ros2_control",
+      "mode": "Concurrent search",
+      "median": 2.7056290789623745,
+      "min": 2.538737982045859,
+      "max": 2.9093435460235924,
+      "blocks": 5,
+      "display": {
+        "value": "2.71",
+        "macro": "TtrControlKeight",
+        "product": "5 timing blocks per search mode"
+      }
+    },
+    {
+      "label": "Fast DDS discovery",
+      "mode": "Serial",
+      "median": 35.56960212497506,
+      "min": 35.506227906851564,
+      "max": 36.496277676022146,
+      "blocks": 5,
+      "display": {
+        "value": "35.57",
+        "macro": "TtrDiscBlind",
+        "product": "5 timing blocks per search mode"
+      }
+    },
+    {
+      "label": "Fast DDS discovery",
+      "mode": "Concurrent search",
+      "median": 8.977766609983519,
+      "min": 8.635104705987033,
+      "max": 9.431416318984702,
+      "blocks": 5,
+      "display": {
+        "value": "8.98",
+        "macro": "TtrDiscKeight",
+        "product": "5 timing blocks per search mode"
+      }
+    },
+    {
+      "label": "Python cancellation",
+      "mode": "Serial",
+      "median": 4.447013551951386,
+      "min": 3.8297985999961384,
+      "max": 4.856443697004579,
+      "blocks": 5,
+      "display": {
+        "value": "4.45",
+        "macro": "TtrPyFound",
+        "product": "5 timing blocks per search mode"
+      }
+    },
+    {
+      "label": "Python cancellation",
+      "mode": "Concurrent search",
+      "median": 4.581582162994891,
+      "min": 4.435122589988168,
+      "max": 4.626810821995605,
+      "blocks": 5,
+      "display": {
+        "value": "4.58",
+        "macro": "TtrPyKeight",
+        "product": "5 timing blocks per search mode"
+      }
+    },
+    {
+      "label": "C++ cancellation",
+      "mode": "Serial",
+      "median": 0.811259301030077,
+      "min": 0.7918785919900984,
+      "max": 1.0105554460315034,
+      "blocks": 5,
+      "display": {
+        "value": "0.81",
+        "macro": "TtrCppFound",
+        "product": "5 timing blocks per search mode"
+      }
+    },
+    {
+      "label": "C++ cancellation",
+      "mode": "Concurrent search",
+      "median": 0.8988820359809324,
+      "min": 0.8904631540062837,
+      "max": 1.1612620239611715,
+      "blocks": 5,
+      "display": {
+        "value": "0.90",
+        "macro": "TtrCppKeight",
+        "product": "5 timing blocks per search mode"
+      }
+    }
+  ],
+  "overhead": [
+    {
+      "label": "Token handoff: hash sink",
+      "value": "2.779",
+      "macro": "HandoffHash",
+      "product": "1 recording sink × 5 timing blocks",
+      "note": "",
+      "unit": "µs"
+    },
+    {
+      "label": "Token handoff: file sink",
+      "value": "3.052",
+      "macro": "HandoffFile",
+      "product": "1 recording sink × 5 timing blocks",
+      "note": "",
+      "unit": "µs"
+    },
+    {
+      "label": "System-call filter: Cyclone DDS",
+      "value": "8.833",
+      "macro": "SeccompCyclone",
+      "product": "1 middleware implementation × 2 filter conditions × 5 timing blocks",
+      "note": "",
+      "unit": "%"
+    },
+    {
+      "label": "System-call filter: Fast DDS",
+      "value": "0.757",
+      "macro": "SeccompFast",
+      "product": "1 middleware implementation × 2 filter conditions × 5 timing blocks",
+      "note": "",
+      "unit": "%"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Largest host count in scale sweep",
+      "value": "32",
+      "macro": "ScaleHostsMax",
+      "product": "6 host counts × 2 execution modes × 5 timing blocks",
+      "note": ""
+    },
+    {
+      "label": "Serial wall / virtual at largest host count",
+      "value": "4.46",
+      "macro": "ScaleSlowMax",
+      "product": "6 host counts × 2 execution modes × 5 timing blocks",
+      "note": ""
+    },
+    {
+      "label": "Largest concurrency",
+      "value": "320",
+      "macro": "ConcKMax",
+      "product": "(1 + 20 + 40 + 80 + 160 + 320) concurrent runs × 5 batches",
+      "note": ""
+    },
+    {
+      "label": "Concurrent runs equal single-run reference",
+      "value": "3,105",
+      "macro": "ConcRunsTotal",
+      "product": "(1 + 20 + 40 + 80 + 160 + 320) concurrent runs × 5 batches",
+      "note": ""
+    },
+    {
+      "label": "Memory guard (GiB)",
+      "value": "19.5",
+      "macro": "ConcMemoryGuardGiB",
+      "product": "(1 + 20 + 40 + 80 + 160 + 320) concurrent runs × 5 batches",
+      "note": ""
+    },
+    {
+      "label": "Serial full-machine speedup",
+      "value": "8.9",
+      "macro": "FullMachineSpeedup",
+      "product": "20 concurrent runs × 5 timing blocks per execution mode",
+      "note": ""
+    },
+    {
+      "label": "Parallel full-machine speedup",
+      "value": "11.2",
+      "macro": "FullMachineParallelSpeedup",
+      "product": "20 concurrent runs × 5 timing blocks per execution mode",
+      "note": ""
+    }
+  ],
+  "rate_products": [
+    {
+      "value": "1,258",
+      "macro": "RslRate",
+      "product": "1 configuration × 5 timing blocks"
+    },
+    {
+      "value": "178",
+      "macro": "EmuOneRate",
+      "product": "1 configuration × 5 timing blocks"
+    },
+    {
+      "value": "386",
+      "macro": "EmuEventsRate",
+      "product": "1 configuration × 5 timing blocks"
+    },
+    {
+      "value": "176",
+      "macro": "EmuTwoRate",
+      "product": "1 configuration × 5 timing blocks"
+    }
+  ],
+  "scale_product": {
+    "value": "0.19",
+    "macro": "ScaleSlowOne",
+    "product": "6 host counts × 2 execution modes × 5 timing blocks"
+  },
+  "throughput_product": {
+    "value": "8.9",
+    "macro": "FullMachineSpeedup",
+    "product": "20 concurrent runs × 5 timing blocks per execution mode"
+  },
+  "ttr_product": {
+    "value": "5.07",
+    "macro": "TtrNavKeight",
+    "product": "5 timing blocks per search mode"
+  },
+  "schema": "rs-emu-charts-v1",
+  "chart": "cost-scale"
+}

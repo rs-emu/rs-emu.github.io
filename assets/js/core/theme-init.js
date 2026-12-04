@@ -1,0 +1,2 @@
+/* Apply a stored theme (or ?theme=light|dark) before first paint; ?section=<id> shows a single section (previews). */
+(function(){try{var q=/[?&]theme=(light|dark)\b/.exec(location.search);var t=q?q[1]:localStorage.getItem("rsemu-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);var s=/[?&]section=([\w-]+)/.exec(location.search);if(s){var st=document.createElement("style");st.textContent="main>section:not(#"+s[1]+"){display:none!important}";document.head.appendChild(st);}}catch(e){}})();

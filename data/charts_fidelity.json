@@ -1,0 +1,582 @@
+{
+  "metrics": [
+    {
+      "label": "Wired regime agreement",
+      "value": "22/22",
+      "macro": "FidNetWiredClassAgree",
+      "product": "22 configurations × 8 seeds × 2 runs; 2 real runs per configuration",
+      "note": "Collapse or recovery classification."
+    },
+    {
+      "label": "Wired numeric agreement",
+      "value": "17/22",
+      "macro": "FidNetWiredPass",
+      "product": "22 configurations × 8 seeds × 2 runs; 2 real runs per configuration",
+      "note": "Numeric latency criteria."
+    },
+    {
+      "label": "Autoware: resource contrasts",
+      "value": "6/6",
+      "macro": "NfawAgree",
+      "product": "3 resource contrasts × 2 quantiles; 8 paired real runs and 8 seed representatives per comparison",
+      "note": "Latency direction and executor ranking at p50 and p99."
+    },
+    {
+      "label": "Autoware: further p99 comparisons",
+      "value": "0/2",
+      "macro": "NfawSixtyAgree",
+      "product": "3 configurations × 8 seeds × 2 runs; 8 real runs per configuration",
+      "note": "Sixty-second p99 latency: real execution shows no change; neither emulated comparison matches."
+    },
+    {
+      "label": "Core-count ordering",
+      "value": "27/27",
+      "macro": "CoresOrderAgree",
+      "product": "27 configurations × 8 seeds × 2 runs; 8 real runs per configuration",
+      "note": "Policy ordering at each core count."
+    },
+    {
+      "label": "Core-reduction direction",
+      "value": "22/27",
+      "macro": "CoresDirectionAgree",
+      "product": "27 configurations × 8 seeds × 2 runs; 8 real runs per configuration",
+      "note": "Direction when reducing the core count."
+    }
+  ],
+  "timing": [
+    {
+      "family": "Autoware",
+      "label": "Single-threaded, two CPUs",
+      "quantile": "p50",
+      "native": 19.07,
+      "emu": 18.87,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-1.0 / -1.0 %",
+        "macro": "AWStTwoErrPair",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "19.07 / 31.63",
+          "macro": "AWStTwoNat",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "18.87 / 31.32",
+          "macro": "AWStTwoEmuPair",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Autoware",
+      "label": "Single-threaded, two CPUs",
+      "quantile": "p90",
+      "native": 31.63,
+      "emu": 31.32,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-1.0 / -1.0 %",
+        "macro": "AWStTwoErrPair",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "19.07 / 31.63",
+          "macro": "AWStTwoNat",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "18.87 / 31.32",
+          "macro": "AWStTwoEmuPair",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Autoware",
+      "label": "Static single-threaded, one CPU",
+      "quantile": "p50",
+      "native": 15.93,
+      "emu": 15.79,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-0.8 / -0.9 %",
+        "macro": "AWSstErrPair",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "15.93 / 15.96",
+          "macro": "AWSstNat",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "15.79 / 15.82",
+          "macro": "AWSstEmuPair",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Autoware",
+      "label": "Static single-threaded, one CPU",
+      "quantile": "p90",
+      "native": 15.96,
+      "emu": 15.82,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-0.8 / -0.9 %",
+        "macro": "AWSstErrPair",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "15.93 / 15.96",
+          "macro": "AWSstNat",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "15.79 / 15.82",
+          "macro": "AWSstEmuPair",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Perception",
+      "label": "Camera to tracker, one CPU",
+      "quantile": "p50",
+      "native": 13.81,
+      "emu": 13.75,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-0.4 / -0.5 %",
+        "macro": "HOPercOneEtoEErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "13.81 / 13.97",
+          "macro": "HOPercOneEtoE",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "13.75 / 13.89",
+          "macro": "HOPercOneEtoEEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Perception",
+      "label": "Camera to tracker, one CPU",
+      "quantile": "p90",
+      "native": 13.97,
+      "emu": 13.89,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-0.4 / -0.5 %",
+        "macro": "HOPercOneEtoEErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "13.81 / 13.97",
+          "macro": "HOPercOneEtoE",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "13.75 / 13.89",
+          "macro": "HOPercOneEtoEEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Perception",
+      "label": "Camera to tracker, two CPUs",
+      "quantile": "p50",
+      "native": 13.57,
+      "emu": 13.42,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-1.1 / -1.3 %",
+        "macro": "HOPercTwoEtoEErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "13.57 / 13.65",
+          "macro": "HOPercTwoEtoE",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "13.42 / 13.48",
+          "macro": "HOPercTwoEtoEEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Perception",
+      "label": "Camera to tracker, two CPUs",
+      "quantile": "p90",
+      "native": 13.65,
+      "emu": 13.48,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-1.1 / -1.3 %",
+        "macro": "HOPercTwoEtoEErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "13.57 / 13.65",
+          "macro": "HOPercTwoEtoE",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "13.42 / 13.48",
+          "macro": "HOPercTwoEtoEEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Perception",
+      "label": "Camera to detector, one CPU",
+      "quantile": "p50",
+      "native": 3.19,
+      "emu": 3.16,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-1.0 / -1.2 %",
+        "macro": "HOPercOneDetErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "3.19 / 3.31",
+          "macro": "HOPercOneDet",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "3.16 / 3.27",
+          "macro": "HOPercOneDetEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Perception",
+      "label": "Camera to detector, one CPU",
+      "quantile": "p90",
+      "native": 3.31,
+      "emu": 3.27,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-1.0 / -1.2 %",
+        "macro": "HOPercOneDetErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "3.19 / 3.31",
+          "macro": "HOPercOneDet",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "3.16 / 3.27",
+          "macro": "HOPercOneDetEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Perception",
+      "label": "Camera to detector, two CPUs",
+      "quantile": "p50",
+      "native": 3.03,
+      "emu": 2.91,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-3.8 / -4.2 %",
+        "macro": "HOPercTwoDetErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "3.03 / 3.08",
+          "macro": "HOPercTwoDet",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "2.91 / 2.95",
+          "macro": "HOPercTwoDetEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Perception",
+      "label": "Camera to detector, two CPUs",
+      "quantile": "p90",
+      "native": 3.08,
+      "emu": 2.95,
+      "unit": "ms",
+      "status": "agreeing",
+      "error": {
+        "value": "-3.8 / -4.2 %",
+        "macro": "HOPercTwoDetErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "3.03 / 3.08",
+          "macro": "HOPercTwoDet",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "2.91 / 2.95",
+          "macro": "HOPercTwoDetEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Autoware",
+      "label": "Single-threaded, one CPU",
+      "quantile": "p50",
+      "native": 19.07,
+      "emu": 16.39,
+      "unit": "ms",
+      "status": "departing",
+      "error": {
+        "value": "-14.0 %",
+        "macro": "AWStOneErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "19.07",
+          "macro": "AWStOne",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "16.39",
+          "macro": "AWStOneEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Autoware",
+      "label": "Single-threaded, Fast DDS",
+      "quantile": "p50",
+      "native": 15.94,
+      "emu": 18.4,
+      "unit": "ms",
+      "status": "departing",
+      "error": {
+        "value": "+15.5 %",
+        "macro": "AWStFdsErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "15.94",
+          "macro": "AWStFds",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "18.40",
+          "macro": "AWStFdsEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Autoware",
+      "label": "Multithreaded, two CPUs",
+      "quantile": "p50",
+      "native": 14.63,
+      "emu": 15.81,
+      "unit": "ms",
+      "status": "departing",
+      "error": {
+        "value": "+8.1 %",
+        "macro": "AWMtTwoErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "14.63",
+          "macro": "AWMtTwo",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "15.81",
+          "macro": "AWMtTwoEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    },
+    {
+      "family": "Autoware",
+      "label": "Multithreaded, four CPUs",
+      "quantile": "p50",
+      "native": 13.17,
+      "emu": 10.0,
+      "unit": "ms",
+      "status": "departing",
+      "error": {
+        "value": "-24.1 %",
+        "macro": "AWMtFourErr",
+        "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+      },
+      "provenance": [
+        {
+          "value": "13.17",
+          "macro": "AWMtFour",
+          "product": "8 real runs per configuration"
+        },
+        {
+          "value": "10.00",
+          "macro": "AWMtFourEmu",
+          "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+        }
+      ]
+    }
+  ],
+  "periods": [
+    {
+      "label": "Real planner period, p50 (ms)",
+      "value": "100.00–100.07",
+      "macro": "AWPeriodNatRange",
+      "product": "8 real runs per configuration",
+      "note": ""
+    },
+    {
+      "label": "Emulated planner period, p50 (ms)",
+      "value": "100.00–100.04",
+      "macro": "AWPeriodEmuRange",
+      "product": "6 configurations × 8 seeds × 2 runs; 8 real runs per configuration",
+      "note": ""
+    }
+  ],
+  "effects": [
+    {
+      "label": "Default reassembly budget",
+      "native": {
+        "value": "33.1",
+        "macro": "FidNetNativeCollapse",
+        "product": "8 real runs per condition"
+      },
+      "emu": {
+        "value": "88.8",
+        "macro": "FidNetEmuCollapse",
+        "product": "8 seeds × 2 runs per condition"
+      },
+      "unit": "s"
+    },
+    {
+      "label": "Recovery control",
+      "native": {
+        "value": "72.1",
+        "macro": "FidNetNativeRecover",
+        "product": "8 real runs per condition"
+      },
+      "emu": {
+        "value": "73.6",
+        "macro": "FidNetEmuRecover",
+        "product": "8 seeds × 2 runs per condition"
+      },
+      "unit": "ms"
+    }
+  ],
+  "resource_effects": [
+    {
+      "label": "DDS discovery",
+      "note": "Blocked multicast prevents delivery; static peers restore it after the initial samples are lost while connecting.",
+      "metrics": [
+        {
+          "label": "Open multicast: emulated delivery",
+          "value": "64/64",
+          "macro": "DiscEmuOpen",
+          "product": "3 configurations × 8 seeds × 2 runs",
+          "note": ""
+        },
+        {
+          "label": "Blocked multicast: emulated delivery",
+          "value": "0/64",
+          "macro": "DiscEmuBlock",
+          "product": "3 configurations × 8 seeds × 2 runs",
+          "note": ""
+        },
+        {
+          "label": "Static peers: emulated delivery",
+          "value": "62/64",
+          "macro": "DiscEmuPeers",
+          "product": "3 configurations × 8 seeds × 2 runs",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "label": "Device-to-device reassembly",
+      "note": "Diagnostic: device CPU profiles are not validated for timing. This comparison concerns collapse and recovery only.",
+      "metrics": [
+        {
+          "label": "Native collapse runs at default budget",
+          "value": "16/16",
+          "macro": "DevBCollapseRuns",
+          "product": "16 real runs",
+          "note": ""
+        },
+        {
+          "label": "Other native runs without collapse",
+          "value": "48",
+          "macro": "DevBNominalRuns",
+          "product": "48 real runs",
+          "note": ""
+        },
+        {
+          "label": "Emulated conditions",
+          "value": "8",
+          "macro": "DevBCellsTotal",
+          "product": "8 configurations × 8 seeds × 2 runs",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "reference": {
+    "value": "native reference: 2 trials per cell",
+    "macro": "FidNetNativeReference",
+    "product": "22 configurations × 8 seeds × 2 runs; 2 real runs per configuration"
+  },
+  "numeric_bound": {
+    "value": "4.2",
+    "macro": "TimingAgreeMax",
+    "product": "1 configuration × 8 seeds × 2 runs; 8 real runs per configuration"
+  },
+  "notes": [
+    "The recovery control is separate from the wired grid.",
+    "Multithreaded four-CPU Autoware fails the CPU-total check. Timing is unvalidated for Nav2, ros2_control, the arm policy service, perception over Fast DDS, and Zenoh talker/listener."
+  ],
+  "schema": "rs-emu-charts-v1",
+  "chart": "fidelity"
+}

@@ -1,0 +1,80 @@
+/* Shared Studio tokens are supplied by the page; charts never override them. */
+.rse-chart{--chart-bg:var(--paper);--chart-surface:var(--surface);--chart-line:var(--line);box-sizing:border-box;position:relative;isolation:isolate;color:var(--ink);background:var(--chart-bg);font:400 13px/1.5 var(--font-sans,system-ui,sans-serif);border:1px solid var(--chart-line);padding:clamp(16px,2.5vw,28px);margin:0 auto 24px;text-align:left;overflow-wrap:anywhere}
+.rse-chart,.rse-chart *{box-sizing:border-box;border-radius:0;box-shadow:none}.rse-chart [hidden]{display:none!important}
+.rse-chart h4,.rse-chart h5,.rse-chart p,.rse-chart figure{margin:0}
+.rse-chart h4{font:500 13px/1.5 var(--font-mono,monospace);margin:24px 0 12px}
+.rse-chart h5{font:500 11px/1.5 var(--font-mono,monospace);text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
+.rse-chart .chart-small,.rse-chart .chart-note{font-size:12px;line-height:1.55;color:var(--muted)}
+.rse-chart .chart-note{margin:14px 0;padding-left:12px;border-left:1px solid var(--chart-line)}
+.rse-chart .chart-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));gap:8px;margin:16px 0}
+.rse-chart .chart-fidelity-metrics{grid-template-columns:repeat(var(--metric-columns,3),minmax(0,1fr))}
+.rse-chart .chart-metric{min-width:0;padding:14px 16px;border:1px solid var(--chart-line);background:var(--chart-surface)}
+.rse-chart .chart-metric-label{font:400 11px/1.5 var(--font-mono,monospace);margin-bottom:8px;min-height:3em}
+.rse-chart .chart-metric strong{display:block;font-family:var(--font-mono,monospace);font-variant-numeric:tabular-nums;font-size:26px;line-height:1.2;font-weight:500;color:var(--accent);letter-spacing:-.04em;margin-bottom:8px}
+.rse-chart meter{width:100%;height:6px;margin-top:12px;accent-color:var(--accent)}
+.rse-chart meter::-webkit-meter-bar{background:var(--chart-line);border:0;border-radius:0}.rse-chart meter::-webkit-meter-optimum-value{background:var(--accent)}
+.rse-chart .chart-controls{display:flex;gap:12px 20px;flex-wrap:wrap;align-items:flex-end;margin:16px 0 20px}
+.rse-chart .chart-select{display:flex;flex-direction:column;gap:5px;font:400 11px/1.5 var(--font-mono,monospace);max-width:100%;flex:0 1 auto}
+.rse-chart select,.rse-chart input,.rse-chart button{font:inherit;color:inherit;border:1px solid var(--control-border);background:var(--chart-bg);padding:10px 12px;min-height:44px;max-width:100%}
+.rse-chart select{cursor:pointer;padding-right:30px;min-width:150px}.rse-chart input{width:245px}
+.rse-chart :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.rse-chart svg [tabindex]:focus-visible{outline:none;stroke:var(--accent);stroke-width:3px}
+.rse-chart [tabindex]{scroll-margin:60px}
+.rse-chart .chart-device-keys{display:flex;flex-wrap:wrap;gap:7px;font-family:var(--font-mono,monospace)}
+.rse-chart .chart-device-keys button{cursor:pointer;font-size:11px;border-bottom-color:var(--device-color,var(--accent))}
+.rse-chart button[aria-pressed=true]{background:var(--chart-surface);outline:2px solid var(--device-color,var(--accent));outline-offset:1px;font-weight:600}
+.rse-chart .chart-pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.rse-chart .chart-scatter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rse-chart .chart-cost-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.rse-chart .chart-figure{min-width:0;margin:0;padding:16px 0;border-top:1px solid var(--chart-line)}
+.rse-chart figcaption{font:500 12px/1.5 var(--font-mono,monospace);margin-bottom:10px}
+.rse-chart .chart-plot-scroll{max-width:100%;overflow-x:auto;padding:4px}
+.rse-chart svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--font-mono,monospace)}
+.rse-chart .chart-axis text{font-size:11px;fill:currentColor}.rse-chart .chart-axis line,.rse-chart .chart-axis path{stroke:var(--muted);stroke-width:.7}
+.rse-chart .chart-axis-label{font-size:11px;fill:currentColor}.rse-chart .chart-row-label{font-size:12px;fill:currentColor}.rse-chart .chart-value{font-size:12px;fill:currentColor;font-variant-numeric:tabular-nums}
+.rse-chart .chart-status{font-size:10px;fill:currentColor}.rse-chart .chart-status.departing{font-weight:700;text-decoration:underline}
+.rse-chart .chart-emulated{fill:var(--accent)}.rse-chart .chart-native{fill:var(--chart-bg);stroke:currentColor;stroke-width:1}
+.rse-chart .chart-guide{stroke:var(--muted);stroke-width:.8}
+.rse-chart .chart-dimmed{opacity:.13}.rse-chart .chart-inline-legend{display:flex;gap:18px;flex-wrap:wrap;font:400 11px/1.5 var(--font-mono,monospace);margin:8px 0}
+.rse-chart .chart-repeat-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1px;background:var(--chart-line)}
+.rse-chart .chart-repeat-map .chart-metric{position:relative;padding-left:48px}
+.rse-chart .chart-repeat-map .chart-metric strong{font-size:26px}.rse-chart .chart-repeat-symbol{position:absolute;left:17px;top:20px;font-size:24px;color:var(--chart-green)}
+.rse-chart.chart-integrated{border:0;padding:0;margin:0;background:transparent}
+.rse-chart .chart-repeat-matrix table{min-width:980px;table-layout:fixed;font-size:11px}
+.rse-chart .chart-repeat-matrix th,.rse-chart .chart-repeat-matrix td{text-align:center;padding:6px 4px}
+.rse-chart .chart-repeat-matrix th:first-child{width:110px;text-align:left;background:var(--chart-bg);position:sticky;left:0;z-index:1}
+.rse-chart .chart-repeat-matrix thead span{display:block;font-size:10px;text-transform:none;letter-spacing:0}
+.rse-chart .chart-repeat-cell{display:block;margin:auto;width:35px;min-height:26px;height:26px;border:0;padding:0;background:var(--accent);color:var(--on-accent);font-size:18px;line-height:1;cursor:help}
+.rse-chart .chart-source{border-top:1px solid var(--chart-line);padding:12px 0 3px;margin-top:14px;font:400 10px/1.6 var(--font-mono,monospace);color:var(--muted)}
+.rse-chart .chart-source span{display:block;margin:0 0 5px}.rse-chart .chart-source a{color:var(--accent);text-underline-offset:3px}
+.rse-chart .chart-tooltip{position:fixed;z-index:1000;pointer-events:none;border:1px solid var(--control-border);padding:12px;background:var(--chart-bg);color:var(--ink);font:400 11px/1.55 var(--font-mono,monospace)}
+.rse-chart .chart-table-scroll{max-width:100%;overflow-x:auto;margin:12px 0}
+.rse-chart table{width:100%;border-collapse:collapse;font-size:12px;min-width:520px;font-variant-numeric:tabular-nums}
+.rse-chart th,.rse-chart td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--chart-line)}
+.rse-chart thead th{font:400 10px/1.5 var(--font-mono,monospace);letter-spacing:.04em;text-transform:uppercase;background:var(--chart-surface)}
+.rse-chart td p+p{margin-top:6px}.rse-chart .chart-result{font-weight:600;color:var(--accent);min-width:100px}
+.rse-chart .chart-data{margin:14px 0}.rse-chart summary{font:500 11px/1.5 var(--font-mono,monospace);cursor:pointer;padding:9px 0;min-height:36px}
+.rse-chart .chart-comparison,.rse-chart .chart-diagnostic{border:1px solid var(--chart-line);padding:16px;margin:14px 0}
+.rse-chart .chart-comparison h4,.rse-chart .chart-diagnostic h4{margin-top:0}
+.rse-chart .chart-diagnostic-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--chart-line)}
+.rse-chart .chart-real-card,.rse-chart .chart-emu-card{padding:16px;background:var(--chart-surface);min-width:0}
+.rse-chart .chart-emu-card{border-top:1px solid var(--accent)}
+.rse-chart .chart-real-card strong{font:500 22px/1.2 var(--font-mono,monospace);font-variant-numeric:tabular-nums}
+.rse-chart .chart-endpoint{font-family:var(--font-mono,monospace);font-variant-numeric:tabular-nums;font-size:14px;padding:6px 0}.rse-chart .chart-endpoint small{display:block;font-size:11px}
+.rse-chart .chart-overhead .chart-metric{margin:9px 0;padding:12px 16px;border:1px solid var(--chart-line)}.rse-chart .chart-overhead .chart-metric-label{min-height:0}.rse-chart .chart-overhead .chart-metric strong{font-size:24px}
+.rse-chart .chart-facets{display:flex;gap:24px;flex-wrap:wrap;margin:16px 0}.rse-chart .chart-facets h4{font-size:12px;margin:0 0 10px}.rse-chart .chart-chip{display:inline-block;border:1px solid var(--chart-line);padding:5px 10px;font:400 11px/1.5 var(--font-mono,monospace);margin:0 5px 6px 0}
+.rse-chart .chart-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:900px){.rse-chart .chart-scatter-grid,.rse-chart .chart-cost-grid{grid-template-columns:1fr}.rse-chart .chart-scatter-grid .chart-figure{max-width:620px;width:100%;margin:auto}}
+@media(max-width:600px){.rse-chart .chart-plot-scroll svg{min-width:var(--plot-min-width)}}
+@media(max-width:520px){.rse-chart{padding:16px 12px}.rse-chart.chart-integrated{padding:0}.rse-chart .chart-pair-grid{grid-template-columns:1fr}.rse-chart .chart-metrics{grid-template-columns:1fr 1fr}.rse-chart .chart-metric{padding:13px 10px}.rse-chart .chart-controls{gap:12px}.rse-chart .chart-select{width:100%}.rse-chart select,.rse-chart input{width:100%}.rse-chart .chart-repeat-map{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.rse-chart .chart-dimmed{transition:opacity .1s}}
+@media print{
+  .rse-chart{background:transparent;border:0;padding:0;margin-bottom:30px;font-size:10pt}
+  .rse-chart .chart-controls,.rse-chart .chart-tooltip{display:none!important}
+  .rse-chart .chart-scatter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.rse-chart .chart-cost-grid{grid-template-columns:1fr 1fr}.rse-chart .chart-metrics{grid-template-columns:repeat(3,1fr)}
+  .rse-chart .chart-figure,.rse-chart .chart-metric,.rse-chart .chart-diagnostic,.rse-chart tr{break-inside:avoid}
+  .rse-chart .chart-table-scroll,.rse-chart .chart-plot-scroll{overflow:visible}.rse-chart svg{min-width:0!important}
+  .rse-chart table{min-width:0;font-size:8pt}.rse-chart .chart-dimmed{opacity:1}.rse-chart details>div{display:block!important}.rse-chart summary{display:none}
+  .rse-chart .chart-source{font-size:8pt}.rse-chart .chart-repeat-matrix table{min-width:0;font-size:6.5pt}.rse-chart .chart-repeat-matrix th:first-child{position:static;width:70px}.rse-chart .chart-repeat-matrix thead span{font-size:6.5pt}
+  .rse-chart .chart-repeat-cell{width:20px;height:18px;min-height:18px;background:transparent;color:currentColor;border:1px solid currentColor;font-size:12px}.rse-chart .chart-repeat-matrix td{padding:3px}
+}

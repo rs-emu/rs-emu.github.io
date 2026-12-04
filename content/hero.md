@@ -1,0 +1,1 @@
+RS-Emu runs unmodified ROS 2 software natively and intercepts its blocking, timing, and communication calls. Declared processor and link models, with processor costs measured on the target machine, decide when its work completes on **one virtual timeline**. Execution joins physics as a controlled variable.
